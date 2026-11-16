@@ -1,0 +1,41 @@
+{
+  "id": "zkm2pwywnu",
+  "name": {
+    "tr": "Hizmetler",
+    "en": "Services",
+    "ar": "الخدمات"
+  },
+  "description": {
+    "tr": "Bir odanın dört katmanı ve haftalık takvim.",
+    "en": "The four layers of a room and a weekly schedule.",
+    "ar": "طبقات الغرفة الأربع وجدول أسبوعي."
+  },
+  "keyword": {
+    "tr": "Hizmetler",
+    "en": "Services",
+    "ar": "الخدمات"
+  },
+  "path": "hizmetler",
+  "icon": "layers",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "1exytj",
+      "a89egr",
+      "e49272"
+    ],
+    "footer": []
+  },
+  "index": 0,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Hizmetler",
+    "en": "Services",
+    "ar": "الخدمات"
+  },
+  "date": "2026-11-16T20:23:27.616Z",
+  "update": "2026-11-16T20:41:28.140Z"
+}

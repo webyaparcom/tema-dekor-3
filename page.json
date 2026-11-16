@@ -1,0 +1,114 @@
+{
+  "data": [
+    {
+      "id": "zkm2pwywnu",
+      "name": {
+        "tr": "Hizmetler",
+        "en": "Services",
+        "ar": "الخدمات"
+      },
+      "description": {
+        "tr": "Bir odanın dört katmanı ve haftalık takvim.",
+        "en": "The four layers of a room and a weekly schedule.",
+        "ar": "طبقات الغرفة الأربع وجدول أسبوعي."
+      },
+      "path": "hizmetler",
+      "icon": "layers",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "1exytj",
+          "a89egr",
+          "e49272"
+        ],
+        "footer": []
+      },
+      "index": 0
+    },
+    {
+      "name": {
+        "tr": "Künye",
+        "en": "Masthead",
+        "ar": "بطاقة المجلة"
+      },
+      "status": "play",
+      "id": "hakkimizda",
+      "path": "hakkimizda",
+      "category": "",
+      "url": "",
+      "index": 1,
+      "icon": "info",
+      "desing": {
+        "header": [],
+        "body": [
+          "ara707",
+          "a89egr"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Fanzinden stüdyoya on beş yıl.",
+        "en": "Fifteen years from fanzine to studio.",
+        "ar": "خمسة عشر عامًا من مجلة هواة إلى استوديو."
+      }
+    },
+    {
+      "id": "ytuuf3i88p",
+      "name": {
+        "tr": "Arşiv",
+        "en": "Archive",
+        "ar": "الأرشيف"
+      },
+      "description": {
+        "tr": "Dergi arşivi: iki sayfalık oda hikâyeleri; görseller temsilîdir.",
+        "en": "Magazine archive: two-page room stories; images are representative.",
+        "ar": "أرشيف المجلة: قصص غرف على صفحتين؛ الصور تمثيلية."
+      },
+      "path": "referanslar",
+      "icon": "menu_book",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "n3ms0y",
+          "e49272"
+        ],
+        "footer": []
+      },
+      "index": 2
+    },
+    {
+      "name": {
+        "tr": "İletişim",
+        "en": "Contact",
+        "ar": "اتصل بنا"
+      },
+      "status": "play",
+      "id": "iletisim",
+      "path": "iletisim",
+      "category": "",
+      "url": "",
+      "index": 3,
+      "icon": "call",
+      "desing": {
+        "header": [],
+        "body": [
+          "8vblgd",
+          "k8mp01"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Danışma formu, adres ve stüdyo saatleri.",
+        "en": "Consult form, address and studio hours.",
+        "ar": "نموذج الاستشارة والعنوان وساعات الاستوديو."
+      }
+    }
+  ],
+  "desc": []
+}
