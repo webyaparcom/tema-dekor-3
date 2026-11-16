@@ -1,0 +1,54 @@
+{
+  "order": false,
+  "user": false,
+  "description": {
+    "tr": "Pervaz Ev Defteri: Kadıköy’de dekorasyon stüdyosu ve ev dergisi — iki sayfalık oda hikâyeleri, odanın katmanları, haftalık takvim ve oda planından danışma. Demo site; içerik kurgusaldır.",
+    "en": "Pervaz Home Journal: a decoration studio and home magazine in Kadikoy — two-page room stories, the layers of a room, a weekly schedule and consults by room plan. Demo site; content is fictional.",
+    "ar": "دفتر بيت برفاز: استوديو ديكور ومجلة منزلية في قاضي كوي — قصص غرف على صفحتين وطبقات الغرفة وجدول أسبوعي واستشارة حسب مخطط الغرفة. موقع تجريبي؛ المحتوى افتراضي."
+  },
+  "keyword": {
+    "tr": "dekorasyon, ev dergisi, iç mekân, oda tasarımı, mobilya seçimi, Kadıköy",
+    "en": "decoration, home magazine, interiors, room design, furniture selection, Kadikoy",
+    "ar": "ديكور، مجلة منزلية، تصميم داخلي، تصميم الغرف، اختيار الأثاث، قاضي كوي"
+  },
+  "category": "Kurumsal",
+  "name": "Pervaz",
+  "domain": "dekor-3.webyapar.com",
+  "langs": {
+    "tr": true,
+    "en": true,
+    "ar": true,
+    "de": false,
+    "ru": false,
+    "es": false,
+    "fr": false,
+    "it": false,
+    "ja": false,
+    "zh": false,
+    "ko": false,
+    "pt": false
+  },
+  "logo": "logo.png",
+  "multi": false,
+  "publishMode": "static",
+  "font": {
+    "body": "lora",
+    "heading": "playfair-display",
+    "ar": {
+      "body": "ibm-plex-sans-arabic",
+      "heading": "noto-naskh-arabic"
+    }
+  },
+  "colorScheme": "auto",
+  "theme_color": "#B5475A",
+  "seo": {
+    "noindex": true
+  },
+  "cssTokens": {
+    "--mx-radius-sm": "0px",
+    "--mx-radius-md": "0px",
+    "--mx-radius-lg": "0px",
+    "--mx-radius-xl": "0px"
+  },
+  "icon": "icon.png"
+}

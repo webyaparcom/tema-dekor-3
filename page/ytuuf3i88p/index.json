@@ -1,0 +1,40 @@
+{
+  "id": "ytuuf3i88p",
+  "name": {
+    "tr": "Arşiv",
+    "en": "Archive",
+    "ar": "الأرشيف"
+  },
+  "description": {
+    "tr": "Dergi arşivi: iki sayfalık oda hikâyeleri; görseller temsilîdir.",
+    "en": "Magazine archive: two-page room stories; images are representative.",
+    "ar": "أرشيف المجلة: قصص غرف على صفحتين؛ الصور تمثيلية."
+  },
+  "keyword": {
+    "tr": "dergi, oda hikâyesi",
+    "en": "magazine, room story",
+    "ar": "مجلة، قصة غرفة"
+  },
+  "path": "referanslar",
+  "icon": "menu_book",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "n3ms0y",
+      "e49272"
+    ],
+    "footer": []
+  },
+  "index": 2,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Arşiv",
+    "en": "Archive",
+    "ar": "الأرشيف"
+  },
+  "date": "2026-11-16T20:23:27.626Z",
+  "update": "2026-11-16T20:41:28.148Z"
+}

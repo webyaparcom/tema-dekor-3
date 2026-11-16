@@ -1,0 +1,47 @@
+{
+  "name": {
+    "tr": "Künye",
+    "en": "Masthead",
+    "ar": "بطاقة المجلة"
+  },
+  "status": "play",
+  "category": "",
+  "id": "hakkimizda",
+  "url": "",
+  "path": "hakkimizda",
+  "index": 1,
+  "icon": "info",
+  "desing": {
+    "header": [],
+    "body": [
+      "ara707",
+      "a89egr"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "Fanzinden stüdyoya on beş yıl.",
+    "en": "Fifteen years from fanzine to studio.",
+    "ar": "خمسة عشر عامًا من مجلة هواة إلى استوديو."
+  },
+  "spot": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "Künye",
+    "en": "Masthead",
+    "ar": "بطاقة المجلة"
+  },
+  "keyword": {
+    "tr": "hakkımızda",
+    "en": "about",
+    "ar": "من نحن"
+  },
+  "text": {},
+  "update": "2026-11-16T20:41:28.144Z",
+  "date": "2026-10-30"
+}
