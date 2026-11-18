@@ -3,17 +3,23 @@
   "name": {
     "tr": "Misyon",
     "en": "Mission",
-    "ar": "المهمة"
+    "ar": "المهمة",
+    "de": "Mission",
+    "ru": "Миссия"
   },
   "description": {
     "tr": "Misyonumuz",
     "en": "Our mission",
-    "ar": "مهمتنا"
+    "ar": "مهمتنا",
+    "de": "Unsere Mission",
+    "ru": "Наша миссия"
   },
   "keyword": {
     "tr": "Misyon",
     "en": "mission, our mission, corporate responsibility",
-    "ar": "الرسالة, رسالتنا, المسؤولية المؤسسية"
+    "ar": "الرسالة, رسالتنا, المسؤولية المؤسسية",
+    "de": "Mission",
+    "ru": "Миссия"
   },
   "path": "misyon",
   "icon": "flag",
@@ -29,12 +35,16 @@
   "text": {
     "tr": "<h2>Misyonumuz</h2>\n<p>Her odayı önce yazıya dökmek, sonra eldeki eşyayı da sayarak sade ve yaşanır bir düzene kavuşturmak.</p>",
     "en": "<h2>Our mission</h2>\n<p>To put every room into words first, then bring it to a simple, liveable order that counts the furniture you already own.</p>",
-    "ar": "<h2>مهمتنا</h2>\n<p>أن نكتب كل غرفة أولًا ثم نصل بها إلى ترتيب بسيط صالح للعيش يحسب حساب الأثاث الموجود.</p>"
+    "ar": "<h2>مهمتنا</h2>\n<p>أن نكتب كل غرفة أولًا ثم نصل بها إلى ترتيب بسيط صالح للعيش يحسب حساب الأثاث الموجود.</p>",
+    "de": "<h2>Unsere Mission</h2>\n<p>Jeden Raum zuerst schriftlich zu erfassen, dann auch den vorhandenen Hausrat zu zählen und so zu einer schlichten, wohnlichen Ordnung zu gelangen.</p>",
+    "ru": "<h2>Наша миссия</h2>\n<p>Сначала описать каждую комнату письменно, затем пересчитать имеющиеся вещи и прийти к простому, удобному для жизни порядку.</p>"
   },
   "title": {
     "tr": "Misyon",
     "en": "Mission",
-    "ar": "المهمة"
+    "ar": "المهمة",
+    "de": "Mission",
+    "ru": "Миссия"
   },
   "date": "2026-11-16T20:23:27.479Z",
   "update": "2026-11-16T20:41:28.157Z",

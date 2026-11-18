@@ -3,17 +3,23 @@
   "name": {
     "tr": "Hizmetler",
     "en": "Services",
-    "ar": "الخدمات"
+    "ar": "الخدمات",
+    "de": "Leistungen",
+    "ru": "Услуги"
   },
   "description": {
     "tr": "Bir odanın dört katmanı ve haftalık takvim.",
     "en": "The four layers of a room and a weekly schedule.",
-    "ar": "طبقات الغرفة الأربع وجدول أسبوعي."
+    "ar": "طبقات الغرفة الأربع وجدول أسبوعي.",
+    "de": "Die vier Schichten eines Raumes und ein Wochenplan.",
+    "ru": "Четыре слоя комнаты и недельное расписание."
   },
   "keyword": {
     "tr": "Hizmetler",
     "en": "Services",
-    "ar": "الخدمات"
+    "ar": "الخدمات",
+    "de": "Leistungen",
+    "ru": "Услуги"
   },
   "path": "hizmetler",
   "icon": "layers",
@@ -34,7 +40,9 @@
   "title": {
     "tr": "Hizmetler",
     "en": "Services",
-    "ar": "الخدمات"
+    "ar": "الخدمات",
+    "de": "Leistungen",
+    "ru": "Услуги"
   },
   "date": "2026-11-16T20:23:27.616Z",
   "update": "2026-11-16T20:41:28.140Z"

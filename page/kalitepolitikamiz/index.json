@@ -3,17 +3,23 @@
   "name": {
     "tr": "Kalite Politikamız",
     "en": "Quality Policy",
-    "ar": "سياسة الجودة"
+    "ar": "سياسة الجودة",
+    "de": "Qualitätspolitik",
+    "ru": "Политика качества"
   },
   "description": {
     "tr": "Kalite politikamız",
     "en": "Our quality policy",
-    "ar": "سياسة الجودة لدينا"
+    "ar": "سياسة الجودة لدينا",
+    "de": "Unsere Qualitätspolitik",
+    "ru": "Наша политика качества"
   },
   "keyword": {
     "tr": "Kalite Politikamız",
     "en": "quality policy, quality, continuous improvement",
-    "ar": "سياسة الجودة, الجودة, التحسين المستمر"
+    "ar": "سياسة الجودة, الجودة, التحسين المستمر",
+    "de": "Qualitätspolitik",
+    "ru": "Политика качества"
   },
   "path": "kalitepolitikamiz",
   "icon": "verified",
@@ -29,12 +35,16 @@
   "text": {
     "tr": "<h2>Kalite Politikamız</h2>\n<p>Yazılı oda notu, numuneyle seçim, haftalık fotoğraflı rapor ve bakım kartı.</p>",
     "en": "<h2>Our quality policy</h2>\n<p>A written room note, sample-based choices, a weekly photo report and a care card.</p>",
-    "ar": "<h2>سياسة الجودة لدينا</h2>\n<p>ملاحظة غرفة مكتوبة واختيار بالعيّنات وتقرير أسبوعي مصوّر وبطاقة عناية.</p>"
+    "ar": "<h2>سياسة الجودة لدينا</h2>\n<p>ملاحظة غرفة مكتوبة واختيار بالعيّنات وتقرير أسبوعي مصوّر وبطاقة عناية.</p>",
+    "de": "<h2>Unsere Qualitätspolitik</h2>\n<p>Schriftlicher Zimmerhinweis, Auswahl anhand von Mustern, wöchentlicher Bericht mit Fotos und Pflegekarte.</p>",
+    "ru": "<h2>Наша политика качества</h2>\n<p>Письменные заметки по комнатам, выбор по образцам, еженедельный отчёт с фотографиями и карта ухода.</p>"
   },
   "title": {
     "tr": "Kalite Politikamız",
     "en": "Quality Policy",
-    "ar": "سياسة الجودة"
+    "ar": "سياسة الجودة",
+    "de": "Qualitätspolitik",
+    "ru": "Политика качества"
   },
   "date": "2026-11-16T20:23:27.479Z",
   "update": "2026-11-16T20:41:28.161Z",

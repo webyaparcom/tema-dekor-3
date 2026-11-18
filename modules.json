@@ -14,28 +14,38 @@
         "ariaLabel": {
           "tr": "Demo site uyarısı",
           "en": "Demo site notice",
-          "ar": "تنبيه الموقع التجريبي"
+          "ar": "تنبيه الموقع التجريبي",
+          "de": "Hinweis zur Demo-Website",
+          "ru": "Предупреждение о демонстрационном сайте"
         },
         "text": {
           "tr": "Bu bir demo sitedir — içerik kurgusaldır, ödeme alınmaz",
           "en": "This is a demo site — the content is fictional and no payment is taken",
-          "ar": "هذا موقع تجريبي — المحتوى افتراضي ولا يتم تحصيل أي مدفوعات"
+          "ar": "هذا موقع تجريبي — المحتوى افتراضي ولا يتم تحصيل أي مدفوعات",
+          "de": "Dies ist eine Demo-Website — die Inhalte sind fiktiv, es wird keine Zahlung entgegengenommen",
+          "ru": "Это демо-сайт — контент вымышленный, оплата не принимается"
         },
         "ctaText": {
           "tr": "Bu temayı iste",
           "en": "Get this theme",
-          "ar": "اطلب هذا القالب"
+          "ar": "اطلب هذا القالب",
+          "de": "Dieses Thema anfordern",
+          "ru": "Заказать эту тему"
         },
         "newTabText": {
           "tr": "(yeni sekmede açılır)",
           "en": "(opens in a new tab)",
-          "ar": "(يفتح في علامة تبويب جديدة)"
+          "ar": "(يفتح في علامة تبويب جديدة)",
+          "de": "(öffnet in einem neuen Tab)",
+          "ru": "(открывается в новой вкладке)"
         },
         "girisHref": "",
         "girisText": {
           "tr": "Üye Girişi",
           "en": "Login",
-          "ar": "تسجيل الدخول"
+          "ar": "تسجيل الدخول",
+          "de": "Mitglieder-Login",
+          "ru": "Вход для участников"
         },
         "hataBildir": "https://webyapar.com/api/portal/tema-hata.js"
       },
@@ -78,28 +88,38 @@
         "badge": {
           "tr": "Emlak",
           "en": "Real estate",
-          "ar": "عقارات"
+          "ar": "عقارات",
+          "de": "Immobilien",
+          "ru": "Недвижимость"
         },
         "title": {
           "tr": "Hayalinizdeki yeri birlikte bulalım",
           "en": "Let's find your dream home together",
-          "ar": "لنجد معًا المكان الذي تحلم به"
+          "ar": "لنجد معًا المكان الذي تحلم به",
+          "de": "Finden wir gemeinsam Ihren Traumort",
+          "ru": "Давайте вместе найдём место вашей мечты"
         },
         "description": {
           "tr": "Satılık ve kiralık seçkin portföy, şeffaf süreç, her ilanda yetki belgesi numarası.",
           "en": "A curated sale and rental portfolio, a transparent process, a permit number on every listing.",
-          "ar": "محفظة مختارة للبيع والإيجار وعملية شفافة ورقم ترخيص في كل إعلان."
+          "ar": "محفظة مختارة للبيع والإيجار وعملية شفافة ورقم ترخيص في كل إعلان.",
+          "de": "Ausgewählte Immobilien zum Kauf und zur Miete, transparenter Ablauf, bei jedem Inserat die Nummer der Vollmacht.",
+          "ru": "Избранный портфель недвижимости на продажу и в аренду, прозрачный процесс, номер разрешительного документа в каждом объявлении."
         },
         "btn1Text": {
           "tr": "İlanları gör",
           "en": "Browse listings",
-          "ar": "تصفح الإعلانات"
+          "ar": "تصفح الإعلانات",
+          "de": "Anzeigen durchsuchen",
+          "ru": "Просмотреть объявления"
         },
         "btn1Url": "ilanlar",
         "btn2Text": {
           "tr": "Değerleme",
           "en": "Valuation",
-          "ar": "التقييم"
+          "ar": "التقييم",
+          "de": "Bewertung",
+          "ru": "Оценка"
         },
         "btn2Url": "iletisim"
       },
@@ -129,127 +149,177 @@
         "title": {
           "tr": "Emlak İlanları",
           "en": "Property Listings",
-          "ar": "إعلانات العقارات"
+          "ar": "إعلانات العقارات",
+          "de": "Immobilienangebote",
+          "ru": "Объявления о недвижимости"
         },
         "subtitle": {
           "tr": "Satılık ve kiralık ilanları süzün, sıralayın ve karşılaştırın.",
           "en": "Filter, sort and compare properties for sale and for rent.",
-          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها."
+          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها.",
+          "de": "Objekte zum Kauf und zur Miete filtern, sortieren und vergleichen.",
+          "ru": "Фильтруйте, сортируйте и сравнивайте объекты на продажу и в аренду."
         },
         "searchLabel": {
           "tr": "İlan ara",
           "en": "Search listings",
-          "ar": "ابحث في الإعلانات"
+          "ar": "ابحث في الإعلانات",
+          "de": "Inserate suchen",
+          "ru": "Искать объявления"
         },
         "searchPlaceholder": {
           "tr": "Semt veya ilan başlığı…",
           "en": "District or listing title…",
-          "ar": "الحي أو عنوان الإعلان…"
+          "ar": "الحي أو عنوان الإعلان…",
+          "de": "Stadtteil oder Anzeigentitel…",
+          "ru": "Район или заголовок объявления…"
         },
         "dealGroupLabel": {
           "tr": "İşlem türü",
           "en": "Deal type",
-          "ar": "نوع الصفقة"
+          "ar": "نوع الصفقة",
+          "de": "Transaktionstyp",
+          "ru": "Тип сделки"
         },
         "dealAll": {
           "tr": "Tümü",
           "en": "All",
-          "ar": "الكل"
+          "ar": "الكل",
+          "de": "Alle",
+          "ru": "Все"
         },
         "dealSale": {
           "tr": "Satılık",
           "en": "For sale",
-          "ar": "للبيع"
+          "ar": "للبيع",
+          "de": "Zu verkaufen",
+          "ru": "Продам"
         },
         "dealRent": {
           "tr": "Kiralık",
           "en": "For rent",
-          "ar": "للإيجار"
+          "ar": "للإيجار",
+          "de": "Zu vermieten",
+          "ru": "Аренда"
         },
         "filtersTitle": {
           "tr": "Filtreler",
           "en": "Filters",
-          "ar": "التصفية"
+          "ar": "التصفية",
+          "de": "Filter",
+          "ru": "Фильтры"
         },
         "typeTitle": {
           "tr": "Emlak türü",
           "en": "Property type",
-          "ar": "نوع العقار"
+          "ar": "نوع العقار",
+          "de": "Eigentumsart",
+          "ru": "Тип недвижимости"
         },
         "roomsTitle": {
           "tr": "Oda sayısı",
           "en": "Rooms",
-          "ar": "عدد الغرف"
+          "ar": "عدد الغرف",
+          "de": "Zimmerzahl",
+          "ru": "Количество комнат"
         },
         "m2Title": {
           "tr": "Alan (m²)",
           "en": "Area (m²)",
-          "ar": "المساحة (م²)"
+          "ar": "المساحة (م²)",
+          "de": "Fläche (m²)",
+          "ru": "Площадь (м²)"
         },
         "priceTitle": {
           "tr": "Fiyat",
           "en": "Price",
-          "ar": "السعر"
+          "ar": "السعر",
+          "de": "Preis",
+          "ru": "Цена"
         },
         "districtTitle": {
           "tr": "Semt",
           "en": "District",
-          "ar": "الحي"
+          "ar": "الحي",
+          "de": "Stadtviertel",
+          "ru": "Район"
         },
         "districtAll": {
           "tr": "Tüm semtler",
           "en": "All districts",
-          "ar": "كل الأحياء"
+          "ar": "كل الأحياء",
+          "de": "Alle Stadtteile",
+          "ru": "Все районы"
         },
         "minLabel": {
           "tr": "En az",
           "en": "Min",
-          "ar": "الحد الأدنى"
+          "ar": "الحد الأدنى",
+          "de": "Mindestens",
+          "ru": "Минимум"
         },
         "maxLabel": {
           "tr": "En çok",
           "en": "Max",
-          "ar": "الحد الأقصى"
+          "ar": "الحد الأقصى",
+          "de": "Max",
+          "ru": "Макс"
         },
         "m2Unit": {
           "tr": "m²",
           "en": "m²",
-          "ar": "م²"
+          "ar": "م²",
+          "de": "m²",
+          "ru": "m²"
         },
         "sortLabel": {
           "tr": "Sırala",
           "en": "Sort by",
-          "ar": "ترتيب حسب"
+          "ar": "ترتيب حسب",
+          "de": "Sortieren",
+          "ru": "Сортировать"
         },
         "sortDate": {
           "tr": "En yeni",
           "en": "Newest",
-          "ar": "الأحدث"
+          "ar": "الأحدث",
+          "de": "Neueste",
+          "ru": "Самые новые"
         },
         "sortPrice": {
           "tr": "Fiyat: düşükten yükseğe",
           "en": "Price: low to high",
-          "ar": "السعر: من الأقل إلى الأعلى"
+          "ar": "السعر: من الأقل إلى الأعلى",
+          "de": "Preis: aufsteigend",
+          "ru": "Цена: по возрастанию"
         },
         "sortPriceDesc": {
           "tr": "Fiyat: yüksekten düşüğe",
           "en": "Price: high to low",
-          "ar": "السعر: من الأعلى إلى الأقل"
+          "ar": "السعر: من الأعلى إلى الأقل",
+          "de": "Preis: absteigend",
+          "ru": "Цена: по убыванию"
         },
         "sortM2": {
           "tr": "Alan: büyükten küçüğe",
           "en": "Area: large to small",
-          "ar": "المساحة: من الأكبر إلى الأصغر"
+          "ar": "المساحة: من الأكبر إلى الأصغر",
+          "de": "Fläche: von groß nach klein",
+          "ru": "Площадь: от большой к малой"
         },
         "sortM2Asc": {
           "tr": "Alan: küçükten büyüğe",
           "en": "Area: small to large",
-          "ar": "المساحة: من الأصغر إلى الأكبر"
+          "ar": "المساحة: من الأصغر إلى الأكبر",
+          "de": "Fläche: von klein nach groß",
+          "ru": "Площадь: от меньшей к большей"
         },
         "resetFilters": {
           "tr": "Filtreleri temizle",
           "en": "Clear filters",
-          "ar": "مسح عوامل التصفية"
+          "ar": "مسح عوامل التصفية",
+          "de": "Filter zurücksetzen",
+          "ru": "Сбросить фильтры"
         },
         "resultCount": {
           "tr": {
@@ -289,62 +359,86 @@
         "noResultTitle": {
           "tr": "Sonuç bulunamadı",
           "en": "No results found",
-          "ar": "لم يتم العثور على نتائج"
+          "ar": "لم يتم العثور على نتائج",
+          "de": "Keine Ergebnisse gefunden",
+          "ru": "Ничего не найдено"
         },
         "noResultText": {
           "tr": "Filtreleri gevşetmeyi veya temizlemeyi deneyin.",
           "en": "Try loosening or clearing your filters.",
-          "ar": "جرّب تخفيف عوامل التصفية أو مسحها."
+          "ar": "جرّب تخفيف عوامل التصفية أو مسحها.",
+          "de": "Versuchen Sie, die Filter zu lockern oder zurückzusetzen.",
+          "ru": "Попробуйте ослабить или сбросить фильтры."
         },
         "pagesLabel": {
           "tr": "Sayfalama",
           "en": "Pagination",
-          "ar": "التنقل بين الصفحات"
+          "ar": "التنقل بين الصفحات",
+          "de": "Seitennavigation",
+          "ru": "Постраничная навигация"
         },
         "prevPage": {
           "tr": "Önceki sayfa",
           "en": "Previous page",
-          "ar": "الصفحة السابقة"
+          "ar": "الصفحة السابقة",
+          "de": "Vorherige Seite",
+          "ru": "Предыдущая страница"
         },
         "nextPage": {
           "tr": "Sonraki sayfa",
           "en": "Next page",
-          "ar": "الصفحة التالية"
+          "ar": "الصفحة التالية",
+          "de": "Nächste Seite",
+          "ru": "Следующая страница"
         },
         "pageN": {
           "tr": "Sayfa {n}",
           "en": "Page {n}",
-          "ar": "الصفحة {n}"
+          "ar": "الصفحة {n}",
+          "de": "Seite {n}",
+          "ru": "Страница {n}"
         },
         "permitLabel": {
           "tr": "Yetki belgesi no",
           "en": "Authorization certificate no.",
-          "ar": "رقم شهادة التفويض"
+          "ar": "رقم شهادة التفويض",
+          "de": "Zulassungsnummer",
+          "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
           "tr": "Yetki belgesi no: örnek ilan (DEMO)",
           "en": "Authorization no.: sample listing (DEMO)",
-          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
+          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
+          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
           "tr": "/ ay",
           "en": "/ month",
-          "ar": "/ شهريًا"
+          "ar": "/ شهريًا",
+          "de": "/ month",
+          "ru": "/ month"
         },
         "details": {
           "tr": "İlan detayı",
           "en": "View listing",
-          "ar": "تفاصيل الإعلان"
+          "ar": "تفاصيل الإعلان",
+          "de": "Anzeigedetails",
+          "ru": "Детали объявления"
         },
         "dateLabel": {
           "tr": "İlan tarihi",
           "en": "Listed on",
-          "ar": "تاريخ الإعلان"
+          "ar": "تاريخ الإعلان",
+          "de": "Einschaltungsdatum",
+          "ru": "Дата размещения"
         },
         "demoNote": {
           "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
           "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
-          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
+          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
         }
       },
       "version": "1.0.0",
@@ -361,27 +455,37 @@
           "daire": {
             "tr": "Daire",
             "en": "Apartment",
-            "ar": "شقة"
+            "ar": "شقة",
+            "de": "Wohnung",
+            "ru": "Квартира"
           },
           "villa": {
             "tr": "Villa",
             "en": "Villa",
-            "ar": "فيلا"
+            "ar": "فيلا",
+            "de": "Villa",
+            "ru": "Villa"
           },
           "rezidans": {
             "tr": "Rezidans",
             "en": "Residence",
-            "ar": "مجمّع سكني"
+            "ar": "مجمّع سكني",
+            "de": "Residenz",
+            "ru": "Резиденция"
           },
           "arsa": {
             "tr": "Arsa",
             "en": "Land",
-            "ar": "أرض"
+            "ar": "أرض",
+            "de": "Grundstück",
+            "ru": "Участок"
           },
           "isyeri": {
             "tr": "İşyeri",
             "en": "Commercial",
-            "ar": "محل تجاري"
+            "ar": "محل تجاري",
+            "de": "Arbeitsplatz",
+            "ru": "Место работы"
           }
         },
         "listings": [
@@ -390,7 +494,9 @@
             "title": {
               "tr": "Deniz manzaralı 3+1 daire",
               "en": "3+1 apartment with sea view",
-              "ar": "شقة 3+1 بإطلالة بحرية"
+              "ar": "شقة 3+1 بإطلالة بحرية",
+              "de": "3+1-Wohnung mit Meerblick",
+              "ru": "Квартира 3+1 с видом на море"
             },
             "deal": "sale",
             "type": "daire",
@@ -401,12 +507,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Kadıköy",
               "en": "Kadikoy",
-              "ar": "قاضي كوي"
+              "ar": "قاضي كوي",
+              "de": "Kadıköy",
+              "ru": "Кадыкёй"
             },
             "img": [],
             "permitNo": "DEMO-34-0001",
@@ -415,7 +525,9 @@
             "badge": {
               "tr": "Yeni",
               "en": "New",
-              "ar": "جديد"
+              "ar": "جديد",
+              "de": "Neu",
+              "ru": "Новинка"
             }
           },
           {
@@ -423,7 +535,9 @@
             "title": {
               "tr": "Bahçe katı 2+1 kiralık daire",
               "en": "2+1 garden-floor apartment for rent",
-              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار"
+              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار",
+              "de": "2+1-Mietwohnung im Gartengeschoss",
+              "ru": "Квартира 2+1 в аренду на садовом этаже"
             },
             "deal": "rent",
             "type": "daire",
@@ -434,12 +548,16 @@
             "city": {
               "tr": "Ankara",
               "en": "Ankara",
-              "ar": "أنقرة"
+              "ar": "أنقرة",
+              "de": "Ankara",
+              "ru": "Ankara"
             },
             "district": {
               "tr": "Çankaya",
               "en": "Cankaya",
-              "ar": "تشانكايا"
+              "ar": "تشانكايا",
+              "de": "Çankaya",
+              "ru": "Чанкая"
             },
             "img": [],
             "permitNo": "DEMO-06-0002",
@@ -451,7 +569,9 @@
             "title": {
               "tr": "Havuzlu müstakil villa",
               "en": "Detached villa with pool",
-              "ar": "فيلا مستقلة مع مسبح"
+              "ar": "فيلا مستقلة مع مسبح",
+              "de": "Freistehende Villa mit Pool",
+              "ru": "Отдельно стоящая вилла с бассейном"
             },
             "deal": "sale",
             "type": "villa",
@@ -462,12 +582,16 @@
             "city": {
               "tr": "Muğla",
               "en": "Mugla",
-              "ar": "موغلا"
+              "ar": "موغلا",
+              "de": "Muğla",
+              "ru": "Мугла"
             },
             "district": {
               "tr": "Bodrum",
               "en": "Bodrum",
-              "ar": "بودروم"
+              "ar": "بودروم",
+              "de": "Bodrum",
+              "ru": "Bodrum"
             },
             "img": [],
             "permitNo": "DEMO-48-0003",
@@ -479,7 +603,9 @@
             "title": {
               "tr": "Eşyalı 1+1 kiralık daire",
               "en": "Furnished 1+1 apartment for rent",
-              "ar": "شقة 1+1 مفروشة للإيجار"
+              "ar": "شقة 1+1 مفروشة للإيجار",
+              "de": "Möblierte 1+1-Wohnung zur Miete",
+              "ru": "Меблированная квартира 1+1 в аренду"
             },
             "deal": "rent",
             "type": "daire",
@@ -490,12 +616,16 @@
             "city": {
               "tr": "İzmir",
               "en": "Izmir",
-              "ar": "إزمير"
+              "ar": "إزمير",
+              "de": "İzmir",
+              "ru": "Измир"
             },
             "district": {
               "tr": "Karşıyaka",
               "en": "Karsiyaka",
-              "ar": "قارشيياكا"
+              "ar": "قارشيياكا",
+              "de": "Karşıyaka",
+              "ru": "Каршияка"
             },
             "img": [],
             "permitNo": "DEMO-35-0004",
@@ -507,7 +637,9 @@
             "title": {
               "tr": "İmarlı satılık arsa",
               "en": "Zoned plot for sale",
-              "ar": "أرض مخططة للبيع"
+              "ar": "أرض مخططة للبيع",
+              "de": "Baugrundstück mit Bebauungsplan zu verkaufen",
+              "ru": "Участок под застройку на продажу"
             },
             "deal": "sale",
             "type": "arsa",
@@ -518,12 +650,16 @@
             "city": {
               "tr": "İzmir",
               "en": "Izmir",
-              "ar": "إزمير"
+              "ar": "إزمير",
+              "de": "İzmir",
+              "ru": "Измир"
             },
             "district": {
               "tr": "Urla",
               "en": "Urla",
-              "ar": "أورلا"
+              "ar": "أورلا",
+              "de": "Urla",
+              "ru": "Urla"
             },
             "img": [],
             "permitNo": "DEMO-35-0005",
@@ -535,7 +671,9 @@
             "title": {
               "tr": "Cadde üstü kiralık dükkân",
               "en": "Street-front shop for rent",
-              "ar": "محل على الشارع الرئيسي للإيجار"
+              "ar": "محل على الشارع الرئيسي للإيجار",
+              "de": "Ladenlokal an der Hauptstraße zu vermieten",
+              "ru": "Магазин на главной улице в аренду"
             },
             "deal": "rent",
             "type": "isyeri",
@@ -546,12 +684,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Şişli",
               "en": "Sisli",
-              "ar": "شيشلي"
+              "ar": "شيشلي",
+              "de": "Şişli",
+              "ru": "Шишли"
             },
             "img": [],
             "permitNo": "DEMO-34-0006",
@@ -563,7 +705,9 @@
             "title": {
               "tr": "Site içinde 2+1 daire",
               "en": "2+1 apartment in a gated complex",
-              "ar": "شقة 2+1 داخل مجمع سكني مسوّر"
+              "ar": "شقة 2+1 داخل مجمع سكني مسوّر",
+              "de": "2+1 Wohnung in einer Wohnanlage",
+              "ru": "Квартира 2+1 в закрытом комплексе"
             },
             "deal": "sale",
             "type": "daire",
@@ -574,12 +718,16 @@
             "city": {
               "tr": "Bursa",
               "en": "Bursa",
-              "ar": "بورصة"
+              "ar": "بورصة",
+              "de": "Bursa",
+              "ru": "Bursa"
             },
             "district": {
               "tr": "Nilüfer",
               "en": "Nilufer",
-              "ar": "نيلوفر"
+              "ar": "نيلوفر",
+              "de": "Nilüfer",
+              "ru": "Nilüfer"
             },
             "img": [],
             "permitNo": "DEMO-16-0007",
@@ -591,7 +739,9 @@
             "title": {
               "tr": "Merkezi konumda 1+1 rezidans",
               "en": "1+1 residence in a central location",
-              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي"
+              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي",
+              "de": "1+1-Residenz in zentraler Lage",
+              "ru": "Резиденция 1+1 в центральном районе"
             },
             "deal": "sale",
             "type": "rezidans",
@@ -602,12 +752,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Beşiktaş",
               "en": "Besiktas",
-              "ar": "بشيكتاش"
+              "ar": "بشيكتاش",
+              "de": "Beşiktaş",
+              "ru": "Бешикташ"
             },
             "img": [],
             "permitNo": "DEMO-34-0008",
@@ -642,7 +796,9 @@
           "label": {
             "tr": "Tamamlanan Proje",
             "en": "Completed Projects",
-            "ar": "مشروع منجز"
+            "ar": "مشروع منجز",
+            "de": "Abgeschlossene Projekte",
+            "ru": "Завершённые проекты"
           },
           "icon": "task_alt"
         },
@@ -652,7 +808,9 @@
           "label": {
             "tr": "Mutlu Müşteri",
             "en": "Happy Customers",
-            "ar": "عميل سعيد"
+            "ar": "عميل سعيد",
+            "de": "Zufriedene Kunden",
+            "ru": "Довольные клиенты"
           },
           "icon": "sentiment_satisfied"
         },
@@ -662,7 +820,9 @@
           "label": {
             "tr": "Yıllık Deneyim",
             "en": "Years of Experience",
-            "ar": "سنوات من الخبرة"
+            "ar": "سنوات من الخبرة",
+            "de": "Jahre Erfahrung",
+            "ru": "Лет опыта"
           },
           "icon": "workspace_premium"
         },
@@ -672,7 +832,9 @@
           "label": {
             "tr": "Destek",
             "en": "Support",
-            "ar": "الدعم"
+            "ar": "الدعم",
+            "de": "Support",
+            "ru": "Поддержка"
           },
           "icon": "support_agent"
         }
@@ -696,17 +858,23 @@
         "badge": {
           "tr": "Ekip",
           "en": "Team",
-          "ar": "الفريق"
+          "ar": "الفريق",
+          "de": "Team",
+          "ru": "Команда"
         },
         "title": {
           "tr": "Danışmanlarımız",
           "en": "Our advisors",
-          "ar": "مستشارونا"
+          "ar": "مستشارونا",
+          "de": "Unsere Berater",
+          "ru": "Наши консультанты"
         },
         "description": {
           "tr": "Alanında deneyimli ekibimiz projelerinize değer katmak için burada.",
           "en": "Our experienced team is here to add value to your projects.",
-          "ar": "فريقنا ذو الخبرة هنا ليضيف قيمة إلى مشاريعك."
+          "ar": "فريقنا ذو الخبرة هنا ليضيف قيمة إلى مشاريعك.",
+          "de": "Unser erfahrenes Team ist hier, um Ihren Projekten Mehrwert zu verleihen.",
+          "ru": "Наша опытная команда готова принести пользу вашим проектам."
         },
         "accentText": "#ffffff"
       },
@@ -718,12 +886,16 @@
           "role": {
             "tr": "Kurucu / CEO",
             "en": "Founder / CEO",
-            "ar": "المؤسس / الرئيس التنفيذي"
+            "ar": "المؤسس / الرئيس التنفيذي",
+            "de": "Gründer / CEO",
+            "ru": "Основатель / CEO"
           },
           "bio": {
             "tr": "10+ yıllık sektör deneyimi ile strateji ve yönetim.",
             "en": "Strategy and management with 10+ years of industry experience.",
-            "ar": "الاستراتيجية والإدارة بخبرة تتجاوز 10 سنوات في القطاع."
+            "ar": "الاستراتيجية والإدارة بخبرة تتجاوز 10 سنوات في القطاع.",
+            "de": "Strategie und Management mit über 10 Jahren Branchenerfahrung.",
+            "ru": "Стратегия и управление с опытом работы в отрасли более 10 лет."
           },
           "img": ""
         },
@@ -732,12 +904,16 @@
           "role": {
             "tr": "Tasarım Direktörü",
             "en": "Design Director",
-            "ar": "مدير التصميم"
+            "ar": "مدير التصميم",
+            "de": "Design Director",
+            "ru": "Арт-директор"
           },
           "bio": {
             "tr": "Marka kimliği ve kullanıcı deneyimi tasarımı.",
             "en": "Brand identity and user experience design.",
-            "ar": "تصميم هوية العلامة التجارية وتجربة المستخدم."
+            "ar": "تصميم هوية العلامة التجارية وتجربة المستخدم.",
+            "de": "Markenidentität und Gestaltung der Nutzererfahrung.",
+            "ru": "Фирменный стиль и дизайн пользовательского опыта."
           },
           "img": ""
         },
@@ -746,12 +922,16 @@
           "role": {
             "tr": "Yazılım Geliştirici",
             "en": "Software Developer",
-            "ar": "مطوّر برمجيات"
+            "ar": "مطوّر برمجيات",
+            "de": "Softwareentwickler",
+            "ru": "Разработчик программного обеспечения"
           },
           "bio": {
             "tr": "Modern web teknolojileri ile ölçeklenebilir çözümler.",
             "en": "Scalable solutions with modern web technologies.",
-            "ar": "حلول قابلة للتوسّع بتقنيات الويب الحديثة."
+            "ar": "حلول قابلة للتوسّع بتقنيات الويب الحديثة.",
+            "de": "Skalierbare Lösungen mit modernen Webtechnologien.",
+            "ru": "Масштабируемые решения на современных веб-технологиях."
           },
           "img": ""
         }
@@ -796,7 +976,9 @@
         "name": {
           "tr": "Bize Ulaşın",
           "en": "Contact Us",
-          "ar": "تواصل معنا"
+          "ar": "تواصل معنا",
+          "de": "Kontaktieren Sie uns",
+          "ru": "Свяжитесь с нами"
         },
         "margin": "30px 0px 30px 0px",
         "linkcolor": "var(--mx-site-primary, #2563eb)",
@@ -850,33 +1032,45 @@
         "name": {
           "tr": "Hakkımızda",
           "en": "About us",
-          "ar": "من نحن"
+          "ar": "من نحن",
+          "de": "Über uns",
+          "ru": "О нас"
         },
         "description": {
           "tr": "Bu sayfa bir tema örneğidir; içerik demo üretiminde doldurulur.",
           "en": "This page is a theme sample; its content is filled in during demo production.",
-          "ar": "هذه الصفحة نموذج للقالب؛ يُملأ محتواها عند إنتاج العرض التجريبي."
+          "ar": "هذه الصفحة نموذج للقالب؛ يُملأ محتواها عند إنتاج العرض التجريبي.",
+          "de": "Diese Seite ist ein Theme-Beispiel; der Inhalt wird bei der Demo-Erstellung befüllt.",
+          "ru": "Эта страница — пример темы; содержание заполняется при создании демо."
         },
         "name2": {
           "tr": "Vizyonumuz",
           "en": "Our Vision",
-          "ar": "رؤيتنا"
+          "ar": "رؤيتنا",
+          "de": "Unsere Vision",
+          "ru": "Наше видение"
         },
         "spot2": {
           "tr": "Sektörümüzde yenilikçi yaklaşımlarla öncü olmak.",
           "en": "To lead our industry with innovative approaches.",
-          "ar": "أن نكون روّادًا في قطاعنا بأساليب مبتكرة."
+          "ar": "أن نكون روّادًا في قطاعنا بأساليب مبتكرة.",
+          "de": "In unserer Branche mit innovativen Ansätzen führend zu sein.",
+          "ru": "Быть лидером в нашей отрасли благодаря инновационным подходам."
         },
         "icon2": "visibility",
         "name3": {
           "tr": "Misyonumuz",
           "en": "Our Mission",
-          "ar": "مهمتنا"
+          "ar": "مهمتنا",
+          "de": "Unsere Mission",
+          "ru": "Наша миссия"
         },
         "spot3": {
           "tr": "İhtiyaç duyulan çözümleri hızlı ve şeffaf sunmak.",
           "en": "Deliver needed solutions quickly and transparently.",
-          "ar": "تقديم الحلول المطلوبة بسرعة وشفافية."
+          "ar": "تقديم الحلول المطلوبة بسرعة وشفافية.",
+          "de": "Die benötigten Lösungen schnell und transparent bereitstellen.",
+          "ru": "Быстро и прозрачно предлагать необходимые решения."
         },
         "icon3": "flag",
         "img": "index.jpg",
@@ -887,7 +1081,9 @@
         "title": {
           "tr": "Kurumsal",
           "en": "Corporate",
-          "ar": "المؤسسة"
+          "ar": "المؤسسة",
+          "de": "Über uns",
+          "ru": "О нас"
         },
         "stil": ""
       },
@@ -917,127 +1113,177 @@
         "title": {
           "tr": "Emlak İlanları",
           "en": "Property Listings",
-          "ar": "إعلانات العقارات"
+          "ar": "إعلانات العقارات",
+          "de": "Immobilienangebote",
+          "ru": "Объявления о недвижимости"
         },
         "subtitle": {
           "tr": "Satılık ve kiralık ilanları süzün, sıralayın ve karşılaştırın.",
           "en": "Filter, sort and compare properties for sale and for rent.",
-          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها."
+          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها.",
+          "de": "Objekte zum Kauf und zur Miete filtern, sortieren und vergleichen.",
+          "ru": "Фильтруйте, сортируйте и сравнивайте объекты на продажу и в аренду."
         },
         "searchLabel": {
           "tr": "İlan ara",
           "en": "Search listings",
-          "ar": "ابحث في الإعلانات"
+          "ar": "ابحث في الإعلانات",
+          "de": "Inserate suchen",
+          "ru": "Искать объявления"
         },
         "searchPlaceholder": {
           "tr": "Semt veya ilan başlığı…",
           "en": "District or listing title…",
-          "ar": "الحي أو عنوان الإعلان…"
+          "ar": "الحي أو عنوان الإعلان…",
+          "de": "Stadtteil oder Anzeigentitel…",
+          "ru": "Район или заголовок объявления…"
         },
         "dealGroupLabel": {
           "tr": "İşlem türü",
           "en": "Deal type",
-          "ar": "نوع الصفقة"
+          "ar": "نوع الصفقة",
+          "de": "Transaktionstyp",
+          "ru": "Тип сделки"
         },
         "dealAll": {
           "tr": "Tümü",
           "en": "All",
-          "ar": "الكل"
+          "ar": "الكل",
+          "de": "Alle",
+          "ru": "Все"
         },
         "dealSale": {
           "tr": "Satılık",
           "en": "For sale",
-          "ar": "للبيع"
+          "ar": "للبيع",
+          "de": "Zu verkaufen",
+          "ru": "Продам"
         },
         "dealRent": {
           "tr": "Kiralık",
           "en": "For rent",
-          "ar": "للإيجار"
+          "ar": "للإيجار",
+          "de": "Zu vermieten",
+          "ru": "Аренда"
         },
         "filtersTitle": {
           "tr": "Filtreler",
           "en": "Filters",
-          "ar": "التصفية"
+          "ar": "التصفية",
+          "de": "Filter",
+          "ru": "Фильтры"
         },
         "typeTitle": {
           "tr": "Emlak türü",
           "en": "Property type",
-          "ar": "نوع العقار"
+          "ar": "نوع العقار",
+          "de": "Eigentumsart",
+          "ru": "Тип недвижимости"
         },
         "roomsTitle": {
           "tr": "Oda sayısı",
           "en": "Rooms",
-          "ar": "عدد الغرف"
+          "ar": "عدد الغرف",
+          "de": "Zimmerzahl",
+          "ru": "Количество комнат"
         },
         "m2Title": {
           "tr": "Alan (m²)",
           "en": "Area (m²)",
-          "ar": "المساحة (م²)"
+          "ar": "المساحة (م²)",
+          "de": "Fläche (m²)",
+          "ru": "Площадь (м²)"
         },
         "priceTitle": {
           "tr": "Fiyat",
           "en": "Price",
-          "ar": "السعر"
+          "ar": "السعر",
+          "de": "Preis",
+          "ru": "Цена"
         },
         "districtTitle": {
           "tr": "Semt",
           "en": "District",
-          "ar": "الحي"
+          "ar": "الحي",
+          "de": "Stadtviertel",
+          "ru": "Район"
         },
         "districtAll": {
           "tr": "Tüm semtler",
           "en": "All districts",
-          "ar": "كل الأحياء"
+          "ar": "كل الأحياء",
+          "de": "Alle Stadtteile",
+          "ru": "Все районы"
         },
         "minLabel": {
           "tr": "En az",
           "en": "Min",
-          "ar": "الحد الأدنى"
+          "ar": "الحد الأدنى",
+          "de": "Mindestens",
+          "ru": "Минимум"
         },
         "maxLabel": {
           "tr": "En çok",
           "en": "Max",
-          "ar": "الحد الأقصى"
+          "ar": "الحد الأقصى",
+          "de": "Max",
+          "ru": "Макс"
         },
         "m2Unit": {
           "tr": "m²",
           "en": "m²",
-          "ar": "م²"
+          "ar": "م²",
+          "de": "m²",
+          "ru": "m²"
         },
         "sortLabel": {
           "tr": "Sırala",
           "en": "Sort by",
-          "ar": "ترتيب حسب"
+          "ar": "ترتيب حسب",
+          "de": "Sortieren",
+          "ru": "Сортировать"
         },
         "sortDate": {
           "tr": "En yeni",
           "en": "Newest",
-          "ar": "الأحدث"
+          "ar": "الأحدث",
+          "de": "Neueste",
+          "ru": "Самые новые"
         },
         "sortPrice": {
           "tr": "Fiyat: düşükten yükseğe",
           "en": "Price: low to high",
-          "ar": "السعر: من الأقل إلى الأعلى"
+          "ar": "السعر: من الأقل إلى الأعلى",
+          "de": "Preis: aufsteigend",
+          "ru": "Цена: по возрастанию"
         },
         "sortPriceDesc": {
           "tr": "Fiyat: yüksekten düşüğe",
           "en": "Price: high to low",
-          "ar": "السعر: من الأعلى إلى الأقل"
+          "ar": "السعر: من الأعلى إلى الأقل",
+          "de": "Preis: absteigend",
+          "ru": "Цена: по убыванию"
         },
         "sortM2": {
           "tr": "Alan: büyükten küçüğe",
           "en": "Area: large to small",
-          "ar": "المساحة: من الأكبر إلى الأصغر"
+          "ar": "المساحة: من الأكبر إلى الأصغر",
+          "de": "Fläche: von groß nach klein",
+          "ru": "Площадь: от большой к малой"
         },
         "sortM2Asc": {
           "tr": "Alan: küçükten büyüğe",
           "en": "Area: small to large",
-          "ar": "المساحة: من الأصغر إلى الأكبر"
+          "ar": "المساحة: من الأصغر إلى الأكبر",
+          "de": "Fläche: von klein nach groß",
+          "ru": "Площадь: от меньшей к большей"
         },
         "resetFilters": {
           "tr": "Filtreleri temizle",
           "en": "Clear filters",
-          "ar": "مسح عوامل التصفية"
+          "ar": "مسح عوامل التصفية",
+          "de": "Filter zurücksetzen",
+          "ru": "Сбросить фильтры"
         },
         "resultCount": {
           "tr": {
@@ -1077,62 +1323,86 @@
         "noResultTitle": {
           "tr": "Sonuç bulunamadı",
           "en": "No results found",
-          "ar": "لم يتم العثور على نتائج"
+          "ar": "لم يتم العثور على نتائج",
+          "de": "Keine Ergebnisse gefunden",
+          "ru": "Ничего не найдено"
         },
         "noResultText": {
           "tr": "Filtreleri gevşetmeyi veya temizlemeyi deneyin.",
           "en": "Try loosening or clearing your filters.",
-          "ar": "جرّب تخفيف عوامل التصفية أو مسحها."
+          "ar": "جرّب تخفيف عوامل التصفية أو مسحها.",
+          "de": "Versuchen Sie, die Filter zu lockern oder zurückzusetzen.",
+          "ru": "Попробуйте ослабить или сбросить фильтры."
         },
         "pagesLabel": {
           "tr": "Sayfalama",
           "en": "Pagination",
-          "ar": "التنقل بين الصفحات"
+          "ar": "التنقل بين الصفحات",
+          "de": "Seitennavigation",
+          "ru": "Постраничная навигация"
         },
         "prevPage": {
           "tr": "Önceki sayfa",
           "en": "Previous page",
-          "ar": "الصفحة السابقة"
+          "ar": "الصفحة السابقة",
+          "de": "Vorherige Seite",
+          "ru": "Предыдущая страница"
         },
         "nextPage": {
           "tr": "Sonraki sayfa",
           "en": "Next page",
-          "ar": "الصفحة التالية"
+          "ar": "الصفحة التالية",
+          "de": "Nächste Seite",
+          "ru": "Следующая страница"
         },
         "pageN": {
           "tr": "Sayfa {n}",
           "en": "Page {n}",
-          "ar": "الصفحة {n}"
+          "ar": "الصفحة {n}",
+          "de": "Seite {n}",
+          "ru": "Страница {n}"
         },
         "permitLabel": {
           "tr": "Yetki belgesi no",
           "en": "Authorization certificate no.",
-          "ar": "رقم شهادة التفويض"
+          "ar": "رقم شهادة التفويض",
+          "de": "Zulassungsnummer",
+          "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
           "tr": "Yetki belgesi no: örnek ilan (DEMO)",
           "en": "Authorization no.: sample listing (DEMO)",
-          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
+          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
+          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
           "tr": "/ ay",
           "en": "/ month",
-          "ar": "/ شهريًا"
+          "ar": "/ شهريًا",
+          "de": "/ month",
+          "ru": "/ month"
         },
         "details": {
           "tr": "İlan detayı",
           "en": "View listing",
-          "ar": "تفاصيل الإعلان"
+          "ar": "تفاصيل الإعلان",
+          "de": "Anzeigedetails",
+          "ru": "Детали объявления"
         },
         "dateLabel": {
           "tr": "İlan tarihi",
           "en": "Listed on",
-          "ar": "تاريخ الإعلان"
+          "ar": "تاريخ الإعلان",
+          "de": "Einschaltungsdatum",
+          "ru": "Дата размещения"
         },
         "demoNote": {
           "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
           "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
-          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
+          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
         }
       },
       "version": "1.0.0",
@@ -1149,27 +1419,37 @@
           "daire": {
             "tr": "Daire",
             "en": "Apartment",
-            "ar": "شقة"
+            "ar": "شقة",
+            "de": "Wohnung",
+            "ru": "Квартира"
           },
           "villa": {
             "tr": "Villa",
             "en": "Villa",
-            "ar": "فيلا"
+            "ar": "فيلا",
+            "de": "Villa",
+            "ru": "Villa"
           },
           "rezidans": {
             "tr": "Rezidans",
             "en": "Residence",
-            "ar": "مجمّع سكني"
+            "ar": "مجمّع سكني",
+            "de": "Residenz",
+            "ru": "Резиденция"
           },
           "arsa": {
             "tr": "Arsa",
             "en": "Land",
-            "ar": "أرض"
+            "ar": "أرض",
+            "de": "Grundstück",
+            "ru": "Участок"
           },
           "isyeri": {
             "tr": "İşyeri",
             "en": "Commercial",
-            "ar": "محل تجاري"
+            "ar": "محل تجاري",
+            "de": "Arbeitsplatz",
+            "ru": "Место работы"
           }
         },
         "listings": [
@@ -1178,7 +1458,9 @@
             "title": {
               "tr": "Deniz manzaralı 3+1 daire",
               "en": "3+1 apartment with sea view",
-              "ar": "شقة 3+1 بإطلالة بحرية"
+              "ar": "شقة 3+1 بإطلالة بحرية",
+              "de": "3+1-Wohnung mit Meerblick",
+              "ru": "Квартира 3+1 с видом на море"
             },
             "deal": "sale",
             "type": "daire",
@@ -1189,12 +1471,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Kadıköy",
               "en": "Kadikoy",
-              "ar": "قاضي كوي"
+              "ar": "قاضي كوي",
+              "de": "Kadıköy",
+              "ru": "Кадыкёй"
             },
             "img": [],
             "permitNo": "DEMO-34-0001",
@@ -1203,7 +1489,9 @@
             "badge": {
               "tr": "Yeni",
               "en": "New",
-              "ar": "جديد"
+              "ar": "جديد",
+              "de": "Neu",
+              "ru": "Новинка"
             }
           },
           {
@@ -1211,7 +1499,9 @@
             "title": {
               "tr": "Bahçe katı 2+1 kiralık daire",
               "en": "2+1 garden-floor apartment for rent",
-              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار"
+              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار",
+              "de": "2+1-Mietwohnung im Gartengeschoss",
+              "ru": "Квартира 2+1 в аренду на садовом этаже"
             },
             "deal": "rent",
             "type": "daire",
@@ -1222,12 +1512,16 @@
             "city": {
               "tr": "Ankara",
               "en": "Ankara",
-              "ar": "أنقرة"
+              "ar": "أنقرة",
+              "de": "Ankara",
+              "ru": "Ankara"
             },
             "district": {
               "tr": "Çankaya",
               "en": "Cankaya",
-              "ar": "تشانكايا"
+              "ar": "تشانكايا",
+              "de": "Çankaya",
+              "ru": "Чанкая"
             },
             "img": [],
             "permitNo": "DEMO-06-0002",
@@ -1239,7 +1533,9 @@
             "title": {
               "tr": "Havuzlu müstakil villa",
               "en": "Detached villa with pool",
-              "ar": "فيلا مستقلة مع مسبح"
+              "ar": "فيلا مستقلة مع مسبح",
+              "de": "Freistehende Villa mit Pool",
+              "ru": "Отдельно стоящая вилла с бассейном"
             },
             "deal": "sale",
             "type": "villa",
@@ -1250,12 +1546,16 @@
             "city": {
               "tr": "Muğla",
               "en": "Mugla",
-              "ar": "موغلا"
+              "ar": "موغلا",
+              "de": "Muğla",
+              "ru": "Мугла"
             },
             "district": {
               "tr": "Bodrum",
               "en": "Bodrum",
-              "ar": "بودروم"
+              "ar": "بودروم",
+              "de": "Bodrum",
+              "ru": "Bodrum"
             },
             "img": [],
             "permitNo": "DEMO-48-0003",
@@ -1267,7 +1567,9 @@
             "title": {
               "tr": "Eşyalı 1+1 kiralık daire",
               "en": "Furnished 1+1 apartment for rent",
-              "ar": "شقة 1+1 مفروشة للإيجار"
+              "ar": "شقة 1+1 مفروشة للإيجار",
+              "de": "Möblierte 1+1-Wohnung zur Miete",
+              "ru": "Меблированная квартира 1+1 в аренду"
             },
             "deal": "rent",
             "type": "daire",
@@ -1278,12 +1580,16 @@
             "city": {
               "tr": "İzmir",
               "en": "Izmir",
-              "ar": "إزمير"
+              "ar": "إزمير",
+              "de": "İzmir",
+              "ru": "Измир"
             },
             "district": {
               "tr": "Karşıyaka",
               "en": "Karsiyaka",
-              "ar": "قارشيياكا"
+              "ar": "قارشيياكا",
+              "de": "Karşıyaka",
+              "ru": "Каршияка"
             },
             "img": [],
             "permitNo": "DEMO-35-0004",
@@ -1295,7 +1601,9 @@
             "title": {
               "tr": "İmarlı satılık arsa",
               "en": "Zoned plot for sale",
-              "ar": "أرض مخططة للبيع"
+              "ar": "أرض مخططة للبيع",
+              "de": "Baugrundstück mit Bebauungsplan zu verkaufen",
+              "ru": "Участок под застройку на продажу"
             },
             "deal": "sale",
             "type": "arsa",
@@ -1306,12 +1614,16 @@
             "city": {
               "tr": "İzmir",
               "en": "Izmir",
-              "ar": "إزمير"
+              "ar": "إزمير",
+              "de": "İzmir",
+              "ru": "Измир"
             },
             "district": {
               "tr": "Urla",
               "en": "Urla",
-              "ar": "أورلا"
+              "ar": "أورلا",
+              "de": "Urla",
+              "ru": "Urla"
             },
             "img": [],
             "permitNo": "DEMO-35-0005",
@@ -1323,7 +1635,9 @@
             "title": {
               "tr": "Cadde üstü kiralık dükkân",
               "en": "Street-front shop for rent",
-              "ar": "محل على الشارع الرئيسي للإيجار"
+              "ar": "محل على الشارع الرئيسي للإيجار",
+              "de": "Ladenlokal an der Hauptstraße zu vermieten",
+              "ru": "Магазин на главной улице в аренду"
             },
             "deal": "rent",
             "type": "isyeri",
@@ -1334,12 +1648,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Şişli",
               "en": "Sisli",
-              "ar": "شيشلي"
+              "ar": "شيشلي",
+              "de": "Şişli",
+              "ru": "Шишли"
             },
             "img": [],
             "permitNo": "DEMO-34-0006",
@@ -1351,7 +1669,9 @@
             "title": {
               "tr": "Site içinde 2+1 daire",
               "en": "2+1 apartment in a gated complex",
-              "ar": "شقة 2+1 داخل مجمع سكني مسوّر"
+              "ar": "شقة 2+1 داخل مجمع سكني مسوّر",
+              "de": "2+1 Wohnung in einer Wohnanlage",
+              "ru": "Квартира 2+1 в закрытом комплексе"
             },
             "deal": "sale",
             "type": "daire",
@@ -1362,12 +1682,16 @@
             "city": {
               "tr": "Bursa",
               "en": "Bursa",
-              "ar": "بورصة"
+              "ar": "بورصة",
+              "de": "Bursa",
+              "ru": "Bursa"
             },
             "district": {
               "tr": "Nilüfer",
               "en": "Nilufer",
-              "ar": "نيلوفر"
+              "ar": "نيلوفر",
+              "de": "Nilüfer",
+              "ru": "Nilüfer"
             },
             "img": [],
             "permitNo": "DEMO-16-0007",
@@ -1379,7 +1703,9 @@
             "title": {
               "tr": "Merkezi konumda 1+1 rezidans",
               "en": "1+1 residence in a central location",
-              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي"
+              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي",
+              "de": "1+1-Residenz in zentraler Lage",
+              "ru": "Резиденция 1+1 в центральном районе"
             },
             "deal": "sale",
             "type": "rezidans",
@@ -1390,12 +1716,16 @@
             "city": {
               "tr": "İstanbul",
               "en": "Istanbul",
-              "ar": "إسطنبول"
+              "ar": "إسطنبول",
+              "de": "Istanbul",
+              "ru": "Стамбул"
             },
             "district": {
               "tr": "Beşiktaş",
               "en": "Besiktas",
-              "ar": "بشيكتاش"
+              "ar": "بشيكتاش",
+              "de": "Beşiktaş",
+              "ru": "Бешикташ"
             },
             "img": [],
             "permitNo": "DEMO-34-0008",
@@ -1424,22 +1754,30 @@
         "text": {
           "tr": "Bu demo {brand} tarafından hazırlanmıştır —",
           "en": "This demo was prepared by {brand} —",
-          "ar": "تم إعداد هذا العرض التجريبي بواسطة {brand} —"
+          "ar": "تم إعداد هذا العرض التجريبي بواسطة {brand} —",
+          "de": "Diese Demo wurde von {brand} erstellt —",
+          "ru": "Это демо подготовлено компанией {brand} —"
         },
         "ctaText": {
           "tr": "Bu temayı iste",
           "en": "Get this theme",
-          "ar": "اطلب هذا القالب"
+          "ar": "اطلب هذا القالب",
+          "de": "Dieses Thema anfordern",
+          "ru": "Заказать эту тему"
         },
         "newTabText": {
           "tr": "(yeni sekmede açılır)",
           "en": "(opens in a new tab)",
-          "ar": "(يفتح في علامة تبويب جديدة)"
+          "ar": "(يفتح في علامة تبويب جديدة)",
+          "de": "(öffnet in einem neuen Tab)",
+          "ru": "(открывается в новой вкладке)"
         },
         "ariaLabel": {
           "tr": "Demo bilgisi",
           "en": "Demo credit",
-          "ar": "معلومات العرض التجريبي"
+          "ar": "معلومات العرض التجريبي",
+          "de": "Demo-Hinweis",
+          "ru": "Демо-информация"
         }
       },
       "veri": {
@@ -1479,7 +1817,9 @@
         "cta_ad": {
           "tr": "Danışma iste",
           "en": "Ask for a consult",
-          "ar": "اطلب استشارة"
+          "ar": "اطلب استشارة",
+          "de": "Beratung anfragen",
+          "ru": "Запросить консультацию"
         },
         "cta_url": "iletisim",
         "tel": "+90 216 038 61 61",
@@ -1502,7 +1842,9 @@
         "cta": {
           "tr": "Danışma iste",
           "en": "Ask for a consult",
-          "ar": "اطلب استشارة"
+          "ar": "اطلب استشارة",
+          "de": "Beratung anfragen",
+          "ru": "Запросить консультацию"
         }
       },
       "data": [],
@@ -1543,17 +1885,23 @@
         "ust": {
           "tr": "Bölüm 3 · Künye",
           "en": "Part 3 · Masthead",
-          "ar": "الجزء 3 · بطاقة المجلة"
+          "ar": "الجزء 3 · بطاقة المجلة",
+          "de": "Abschnitt 3 · Impressum",
+          "ru": "Раздел 3 · Выходные данные"
         },
         "baslik": {
           "tr": "Fanzinden stüdyoya on beş yıl",
           "en": "Fifteen years from fanzine to studio",
-          "ar": "خمسة عشر عامًا من مجلة هواة إلى استوديو"
+          "ar": "خمسة عشر عامًا من مجلة هواة إلى استوديو",
+          "de": "Fünfzehn Jahre vom Fanzine zum Studio",
+          "ru": "Пятнадцать лет от фанзина до студии"
         },
         "metin": {
           "tr": "En eski sayı en altta. İçerik kurgusaldır; görseller temsilîdir.",
           "en": "The oldest issue is at the bottom. Content is fictional; images are representative.",
-          "ar": "أقدم عدد في الأسفل. المحتوى افتراضي والصور تمثيلية."
+          "ar": "أقدم عدد في الأسفل. المحتوى افتراضي والصور تمثيلية.",
+          "de": "Die älteste Ausgabe steht ganz unten. Inhalte sind fiktiv; die Bilder sind symbolisch.",
+          "ru": "Самый старый выпуск — внизу. Содержание условное; изображения символические."
         },
         "bg": "var(--mx-site-bg, #ffffff)",
         "text": "var(--mx-site-text, #111318)",
@@ -1578,12 +1926,16 @@
           "baslik": {
             "tr": "Sayı 1 · fotokopi fanzin",
             "en": "Issue 1 · photocopied fanzine",
-            "ar": "العدد 1 · مجلة هواة مصوّرة"
+            "ar": "العدد 1 · مجلة هواة مصوّرة",
+            "de": "Ausgabe 1 · Fotokopie-Fanzine",
+            "ru": "Выпуск 1 · фотокопированный фанзин"
           },
           "metin": {
             "tr": "Moda’daki evlerden on iki sayfalık bir defter.",
             "en": "A twelve-page booklet about homes in Moda.",
-            "ar": "كُتيّب من اثنتي عشرة صفحة عن بيوت مودا."
+            "ar": "كُتيّب من اثنتي عشرة صفحة عن بيوت مودا.",
+            "de": "Ein zwölfseitiges Heft über Häuser in Moda.",
+            "ru": "Двенадцатистраничная брошюра о домах в Moda."
           }
         },
         {
@@ -1592,12 +1944,16 @@
           "baslik": {
             "tr": "Stüdyo açıldı",
             "en": "The studio opens",
-            "ar": "افتتاح الاستوديو"
+            "ar": "افتتاح الاستوديو",
+            "de": "Das Studio öffnet",
+            "ru": "Студия открыта"
           },
           "metin": {
             "tr": "Okurların sorduğu odalar için ilk danışmalar.",
             "en": "The first consults for rooms readers asked about.",
-            "ar": "أولى الاستشارات لغرف سأل عنها القرّاء."
+            "ar": "أولى الاستشارات لغرف سأل عنها القرّاء.",
+            "de": "Erste Beratungen für Räume, nach denen Leser gefragt haben.",
+            "ru": "Первые консультации по комнатам, о которых спрашивали читатели."
           }
         },
         {
@@ -1606,12 +1962,16 @@
           "baslik": {
             "tr": "Malzeme kütüphanesi",
             "en": "Material library",
-            "ar": "مكتبة المواد"
+            "ar": "مكتبة المواد",
+            "de": "Materialbibliothek",
+            "ru": "Библиотека материалов"
           },
           "metin": {
             "tr": "Kumaş, ahşap ve boya numunelerinden bir duvar.",
             "en": "A wall of fabric, wood and paint samples.",
-            "ar": "جدار من عيّنات الأقمشة والأخشاب والدهانات."
+            "ar": "جدار من عيّنات الأقمشة والأخشاب والدهانات.",
+            "de": "Eine Wand aus Stoff-, Holz- und Farbmustern.",
+            "ru": "Стена из образцов тканей, дерева и красок."
           }
         },
         {
@@ -1620,12 +1980,16 @@
           "baslik": {
             "tr": "Yüzüncü ev",
             "en": "The hundredth home",
-            "ar": "البيت المئة"
+            "ar": "البيت المئة",
+            "de": "Das hundertste Haus",
+            "ru": "Сотый дом"
           },
           "metin": {
             "tr": "Her eve iki sayfalık bir yazılı not kaldı.",
             "en": "Every home kept a two-page written note.",
-            "ar": "بقيت لكل بيت ملاحظة مكتوبة من صفحتين."
+            "ar": "بقيت لكل بيت ملاحظة مكتوبة من صفحتين.",
+            "de": "In jedem Haus blieb eine zweiseitige schriftliche Notiz zurück.",
+            "ru": "В каждом доме осталась письменная записка на две страницы."
           }
         },
         {
@@ -1634,12 +1998,16 @@
           "baslik": {
             "tr": "Ev Defteri · Sayı 07",
             "en": "Home Journal · Issue 07",
-            "ar": "دفتر البيت · العدد 07"
+            "ar": "دفتر البيت · العدد 07",
+            "de": "Ev Defteri · Ausgabe 07",
+            "ru": "Ev Defteri · Выпуск 07"
           },
           "metin": {
             "tr": "Dergi çevrimiçi; danışma randevuyla.",
             "en": "The magazine is online; consults are by appointment.",
-            "ar": "المجلة على الإنترنت؛ والاستشارة بموعد مسبق."
+            "ar": "المجلة على الإنترنت؛ والاستشارة بموعد مسبق.",
+            "de": "Magazin online; Beratung nach Terminvereinbarung.",
+            "ru": "Журнал онлайн; консультации по записи."
           }
         }
       ],
@@ -1684,17 +2052,23 @@
         "ust": {
           "tr": "Bölüm 2 · Katmanlar",
           "en": "Part 2 · Layers",
-          "ar": "الجزء 2 · الطبقات"
+          "ar": "الجزء 2 · الطبقات",
+          "de": "Teil 2 · Ebenen",
+          "ru": "Часть 2 · Слои"
         },
         "baslik": {
           "tr": "Bir oda dört katmandan okunur",
           "en": "A room reads in four layers",
-          "ar": "تُقرأ الغرفة في أربع طبقات"
+          "ar": "تُقرأ الغرفة في أربع طبقات",
+          "de": "Ein Zimmer wird in vier Schichten gelesen",
+          "ru": "Комната читается в четырёх слоях"
         },
         "metin": {
           "tr": "Zeminden ışığa doğru: her katmanı ayrı düşünür, ayrı yazarız. İçerik kurgusaldır; görseller temsilîdir.",
           "en": "From floor to light: we think about and write each layer separately. Content is fictional; images are representative.",
-          "ar": "من الأرضية إلى الضوء: نفكّر في كل طبقة ونكتب عنها على حدة. المحتوى افتراضي والصور تمثيلية."
+          "ar": "من الأرضية إلى الضوء: نفكّر في كل طبقة ونكتب عنها على حدة. المحتوى افتراضي والصور تمثيلية.",
+          "de": "Vom Boden bis zum Licht: Wir denken und schreiben jede Ebene separat. Inhalte sind fiktiv; Bilder sind repräsentativ.",
+          "ru": "От пола к свету: мы думаем и пишем о каждом слое отдельно. Контент вымышленный; изображения иллюстративные."
         },
         "img": "/img/dekor-showroom.webp",
         "bg": "var(--mx-site-surface, #f6f7f9)",
@@ -1715,12 +2089,16 @@
         "ctaLabel": {
           "tr": "Danışma iste",
           "en": "Ask for a consult",
-          "ar": "اطلب استشارة"
+          "ar": "اطلب استشارة",
+          "de": "Beratung anfragen",
+          "ru": "Запросить консультацию"
         },
         "imgAlt": {
           "tr": "Keten kanepeli, ahşap sehpalı geniş salon",
           "en": "A wide living room with linen sofas and a wooden table",
-          "ar": "صالة واسعة بأرائك كتانية وطاولة خشبية"
+          "ar": "صالة واسعة بأرائك كتانية وطاولة خشبية",
+          "de": "Großer Salon mit Leinensofa und Holztisch",
+          "ru": "Просторная гостиная с льняным диваном и деревянным столиком"
         },
         "ctaUrl": "iletisim"
       },
@@ -1730,18 +2108,24 @@
           "baslik": {
             "tr": "Zemin",
             "en": "Floor",
-            "ar": "الأرضية"
+            "ar": "الأرضية",
+            "de": "Boden",
+            "ru": "Пол"
           },
           "metin": {
             "tr": "Halı, parke tonu ve eşik: odanın en uzun ömürlü kararı.",
             "en": "Rug, floor tone and thresholds: the room’s longest-lasting decision.",
-            "ar": "السجادة ولون الباركيه والعتبات: أطول قرارات الغرفة عمرًا."
+            "ar": "السجادة ولون الباركيه والعتبات: أطول قرارات الغرفة عمرًا.",
+            "de": "Teppich, Bodentönung und Schwelle: die langlebigste Entscheidung im Raum.",
+            "ru": "Ковёр, оттенок пола и порог: самое долговечное решение в комнате."
           },
           "img": "/img/dekor-urun-hali.webp",
           "alt": {
             "tr": "Bej yün dokuma halı",
             "en": "A beige woven wool rug",
-            "ar": "سجادة صوف منسوجة بيج"
+            "ar": "سجادة صوف منسوجة بيج",
+            "de": "Beige Wollgewebe-Teppich",
+            "ru": "Бежевый ковёр из шерстяного плетения"
           }
         },
         {
@@ -1749,18 +2133,24 @@
           "baslik": {
             "tr": "Duvar",
             "en": "Walls",
-            "ar": "الجدران"
+            "ar": "الجدران",
+            "de": "Wand",
+            "ru": "Стена"
           },
           "metin": {
             "tr": "Boya, pervaz ve raf; renk önce numune kartonda denenir.",
             "en": "Paint, mouldings and shelves; colour is tried on sample boards first.",
-            "ar": "الدهان والإطارات والرفوف؛ يُجرَّب اللون أولًا على لوح عيّنات."
+            "ar": "الدهان والإطارات والرفوف؛ يُجرَّب اللون أولًا على لوح عيّنات.",
+            "de": "Farbe, Leisten und Regale; Farbe wird zuerst auf Mustertafeln getestet.",
+            "ru": "Краска, наличники и полки; цвет сначала проверяется на образцах."
           },
           "img": "/img/dekor-lifestyle-4.webp",
           "alt": {
             "tr": "Ahşap konsol, ayna ve vazo",
             "en": "A wooden console, a mirror and a vase",
-            "ar": "طاولة جانبية خشبية ومرآة ومزهرية"
+            "ar": "طاولة جانبية خشبية ومرآة ومزهرية",
+            "de": "Holzkonsole, Spiegel und Vase",
+            "ru": "Деревянный консоль, зеркало и ваза"
           }
         },
         {
@@ -1768,18 +2158,24 @@
           "baslik": {
             "tr": "Eşya ve tekstil",
             "en": "Furniture and textiles",
-            "ar": "الأثاث والمنسوجات"
+            "ar": "الأثاث والمنسوجات",
+            "de": "Hausrat und Textilien",
+            "ru": "Вещи и текстиль"
           },
           "metin": {
             "tr": "Elde olanı sayarız; yenisi ancak boşluk varsa gelir.",
             "en": "We count what you already own; new pieces come only where there is a gap.",
-            "ar": "نحصي ما لديك؛ ولا تأتي قطعة جديدة إلا حيث يوجد فراغ."
+            "ar": "نحصي ما لديك؛ ولا تأتي قطعة جديدة إلا حيث يوجد فراغ.",
+            "de": "Wir zählen, was Sie bereits besitzen; Neues kommt nur, wo eine Lücke ist.",
+            "ru": "Мы считаем то, что у вас уже есть; новое приходит только там, где есть пробел."
           },
           "img": "/img/dekor-kategori-1.webp",
           "alt": {
             "tr": "Keten kanepe ve ahşap sehpa",
             "en": "A linen sofa and a wooden side table",
-            "ar": "أريكة كتانية وطاولة خشبية صغيرة"
+            "ar": "أريكة كتانية وطاولة خشبية صغيرة",
+            "de": "Leinensofa und Holztisch",
+            "ru": "Льняной диван и деревянный столик"
           }
         },
         {
@@ -1787,18 +2183,24 @@
           "baslik": {
             "tr": "Işık",
             "en": "Light",
-            "ar": "الضوء"
+            "ar": "الضوء",
+            "de": "Licht",
+            "ru": "Свет"
           },
           "metin": {
             "tr": "Tavan, masa ve okuma ışığı üç ayrı katman; akşam ayrı yazılır.",
             "en": "Ceiling, table and reading light are three separate layers; evenings get their own note.",
-            "ar": "ضوء السقف والطاولة والقراءة ثلاث طبقات منفصلة؛ وللمساء ملاحظة خاصة."
+            "ar": "ضوء السقف والطاولة والقراءة ثلاث طبقات منفصلة؛ وللمساء ملاحظة خاصة.",
+            "de": "Decken-, Tisch- und Leselicht sind drei getrennte Schichten; der Abend wird separat aufgeführt.",
+            "ru": "Потолочный, настольный свет и свет для чтения — три отдельных слоя; вечер описан отдельно."
           },
           "img": "/img/dekor-urun-aydinlatma.webp",
           "alt": {
             "tr": "Keten abajurlu pirinç masa lambası",
             "en": "A brass table lamp with a linen shade",
-            "ar": "مصباح طاولة نحاسي بغطاء كتاني"
+            "ar": "مصباح طاولة نحاسي بغطاء كتاني",
+            "de": "Messing-Tischlampe mit Leinenschirm",
+            "ru": "Латунная настольная лампа с льняным абажуром"
           }
         }
       ],
@@ -1844,22 +2246,30 @@
         "ust": {
           "tr": "İletişim",
           "en": "Contact",
-          "ar": "اتصل بنا"
+          "ar": "اتصل بنا",
+          "de": "Kontakt",
+          "ru": "Контакты"
         },
         "baslik": {
           "tr": "Odanızı bize anlatın",
           "en": "Tell us about your room",
-          "ar": "حدّثنا عن غرفتك"
+          "ar": "حدّثنا عن غرفتك",
+          "de": "Erzählen Sie uns von Ihrem Zimmer",
+          "ru": "Расскажите нам о вашей комнате"
         },
         "metin": {
           "tr": "Bir yanda stüdyonun adresi ve saatleri, öbür yanda kısa form. İki iş günü içinde ilk görüşme için yazarız. Bu form demodur; e-posta istemciniz açılır, veri saklanmaz.",
           "en": "Studio address and hours on one side, a short form on the other. We write back within two working days to set a first meeting. This form is a demo; it opens your e-mail client and stores no data.",
-          "ar": "في جهة عنوان الاستوديو وساعاته، وفي الأخرى نموذج قصير. نكتب إليك خلال يومي عمل لتحديد اللقاء الأول. هذا النموذج تجريبي؛ يفتح برنامج البريد لديك ولا يحفظ أي بيانات."
+          "ar": "في جهة عنوان الاستوديو وساعاته، وفي الأخرى نموذج قصير. نكتب إليك خلال يومي عمل لتحديد اللقاء الأول. هذا النموذج تجريبي؛ يفتح برنامج البريد لديك ولا يحفظ أي بيانات.",
+          "de": "Auf der einen Seite Adresse und Zeiten des Studios, auf der anderen ein kurzes Formular. Innerhalb von zwei Werktagen schreiben wir Ihnen für das erste Gespräch. Dieses Formular ist eine Demo; Ihr E-Mail-Programm öffnet sich, es werden keine Daten gespeichert.",
+          "ru": "С одной стороны адрес и часы работы студии, с другой — короткая форма. В течение двух рабочих дней мы напишем вам для первой встречи. Эта форма — демо; откроется ваш почтовый клиент, данные не сохраняются."
         },
         "adres": {
           "tr": "Moda Caddesi, Ferit Tek Sokak No: 9, Kadıköy, İstanbul (kurgusal adres)",
           "en": "9 Ferit Tek Street, Moda, Kadikoy, Istanbul (fictional address)",
-          "ar": "شارع فريد تك رقم 9، مودا، قاضي كوي، إسطنبول (عنوان افتراضي)"
+          "ar": "شارع فريد تك رقم 9، مودا، قاضي كوي، إسطنبول (عنوان افتراضي)",
+          "de": "Moda Caddesi, Ferit Tek Sokak No: 9, Kadıköy, İstanbul (fiktive Adresse)",
+          "ru": "Moda Caddesi, Ferit Tek Sokak No: 9, Кадыкёй, Стамбул (вымышленный адрес)"
         },
         "telefon": "+90 216 038 61 61",
         "eposta": "yazi@pervazev.example",
@@ -1867,14 +2277,18 @@
         "saat": {
           "tr": "Sal–Cmt 10:00 – 19:00 · randevuyla",
           "en": "Tue–Sat 10:00 – 19:00 · by appointment",
-          "ar": "الثلاثاء–السبت 10:00 – 19:00 · بموعد مسبق"
+          "ar": "الثلاثاء–السبت 10:00 – 19:00 · بموعد مسبق",
+          "de": "Di–Sa 10:00 – 19:00 · nach Vereinbarung",
+          "ru": "Вт–Сб 10:00 – 19:00 · по записи"
         },
         "haritaUrl": "",
         "haritaGomme": "",
         "waMesaj": {
           "tr": "Merhaba Pervaz, bir oda için danışmak istiyorum.",
           "en": "Hello Pervaz, I would like a consult for a room.",
-          "ar": "مرحبًا برفاز، أودّ استشارة بخصوص غرفة."
+          "ar": "مرحبًا برفاز، أودّ استشارة بخصوص غرفة.",
+          "de": "Hallo Pervaz, ich möchte mich über ein Zimmer beraten lassen.",
+          "ru": "Здравствуйте, Перваз, я хотел бы проконсультироваться по поводу комнаты."
         },
         "bg": "var(--mx-site-bg, #ffffff)",
         "text": "var(--mx-site-text, #111318)",
@@ -1892,14 +2306,18 @@
         "address": {
           "tr": "Moda Caddesi, Ferit Tek Sokak No: 9, Kadıköy, İstanbul (kurgusal adres)",
           "en": "9 Ferit Tek Street, Moda, Kadikoy, Istanbul (fictional address)",
-          "ar": "شارع فريد تك رقم 9، مودا، قاضي كوي، إسطنبول (عنوان افتراضي)"
+          "ar": "شارع فريد تك رقم 9، مودا، قاضي كوي، إسطنبول (عنوان افتراضي)",
+          "de": "Moda Caddesi, Ferit Tek Sokak No: 9, Kadıköy, İstanbul (fiktive Adresse)",
+          "ru": "Moda Caddesi, Ferit Tek Sokak No: 9, Кадыкёй, Стамбул (вымышленный адрес)"
         },
         "phone": "+90 216 038 61 61",
         "email": "yazi@pervazev.example",
         "hours": {
           "tr": "Sal–Cmt 10:00 – 19:00 · randevuyla",
           "en": "Tue–Sat 10:00 – 19:00 · by appointment",
-          "ar": "الثلاثاء–السبت 10:00 – 19:00 · بموعد مسبق"
+          "ar": "الثلاثاء–السبت 10:00 – 19:00 · بموعد مسبق",
+          "de": "Di–Sa 10:00 – 19:00 · nach Vereinbarung",
+          "ru": "Вт–Сб 10:00 – 19:00 · по записи"
         },
         "social": [],
         "title": "",
@@ -1907,17 +2325,23 @@
         "panelTitle": {
           "tr": "Pervaz Ev Defteri",
           "en": "Pervaz Home Journal",
-          "ar": "دفتر بيت برفاز"
+          "ar": "دفتر بيت برفاز",
+          "de": "Pervaz Haushaltsbuch",
+          "ru": "Домашний журнал Pervaz"
         },
         "panelText": {
           "tr": "İçerik kurgusaldır; görseller temsilîdir.",
           "en": "Content is fictional; images are representative.",
-          "ar": "المحتوى افتراضي والصور تمثيلية."
+          "ar": "المحتوى افتراضي والصور تمثيلية.",
+          "de": "Inhalte sind fiktiv; Bilder sind repräsentativ.",
+          "ru": "Контент вымышленный; изображения иллюстративные."
         },
         "formTitle": {
           "tr": "Danışma formu",
           "en": "Consult form",
-          "ar": "نموذج الاستشارة"
+          "ar": "نموذج الاستشارة",
+          "de": "Beratungsformular",
+          "ru": "Форма консультации"
         },
         "subjects": [
           {
@@ -1925,7 +2349,9 @@
             "name": {
               "tr": "Tek oda",
               "en": "Single room",
-              "ar": "غرفة واحدة"
+              "ar": "غرفة واحدة",
+              "de": "Einzelzimmer",
+              "ru": "Однокомнатный"
             }
           },
           {
@@ -1933,7 +2359,9 @@
             "name": {
               "tr": "Bütün ev",
               "en": "Whole home",
-              "ar": "البيت كله"
+              "ar": "البيت كله",
+              "de": "Das ganze Haus",
+              "ru": "Весь дом"
             }
           },
           {
@@ -1941,7 +2369,9 @@
             "name": {
               "tr": "Eşya seçimi",
               "en": "Furniture choice",
-              "ar": "اختيار الأثاث"
+              "ar": "اختيار الأثاث",
+              "de": "Auswahl der Gegenstände",
+              "ru": "Выбор вещей"
             }
           },
           {
@@ -1949,35 +2379,47 @@
             "name": {
               "tr": "Dergi / yazı",
               "en": "Magazine / writing",
-              "ar": "المجلة / الكتابة"
+              "ar": "المجلة / الكتابة",
+              "de": "Zeitschrift / Text",
+              "ru": "Журнал / статья"
             }
           }
         ],
         "kvkkText": {
           "tr": "Kişisel verilerimin bu talebin yanıtlanması amacıyla işlenmesine ilişkin aydınlatma metnini okudum.",
           "en": "I have read the privacy notice on how my personal data is processed to answer this request.",
-          "ar": "لقد قرأت إشعار الخصوصية المتعلق بمعالجة بياناتي الشخصية للرد على هذا الطلب."
+          "ar": "لقد قرأت إشعار الخصوصية المتعلق بمعالجة بياناتي الشخصية للرد على هذا الطلب.",
+          "de": "Ich habe die Datenschutzerklärung zur Verarbeitung meiner personenbezogenen Daten zur Beantwortung dieser Anfrage gelesen.",
+          "ru": "Я ознакомился(лась) с уведомлением о конфиденциальности об обработке моих персональных данных для ответа на этот запрос."
         },
         "kvkkLinkText": {
           "tr": "Aydınlatma metni",
           "en": "Privacy notice",
-          "ar": "إشعار الخصوصية"
+          "ar": "إشعار الخصوصية",
+          "de": "Datenschutzhinweis",
+          "ru": "Информация об обработке данных"
         },
         "kvkkHref": "kisiselveriler",
         "konuEtiket": {
           "tr": "Konu",
           "en": "Topic",
-          "ar": "الموضوع"
+          "ar": "الموضوع",
+          "de": "Thema",
+          "ru": "Тема"
         },
         "konuIlk": {
           "tr": "Konu seçin",
           "en": "Choose a topic",
-          "ar": "اختر الموضوع"
+          "ar": "اختر الموضوع",
+          "de": "Thema wählen",
+          "ru": "Выберите тему"
         },
         "mailSubject": {
           "tr": "Danışma talebi",
           "en": "Consult request",
-          "ar": "طلب استشارة"
+          "ar": "طلب استشارة",
+          "de": "Beratungsanfrage",
+          "ru": "Заявка на консультацию"
         }
       },
       "data": [],
@@ -2019,28 +2461,38 @@
         "ust": {
           "tr": "Bölüm 4 · Danışma",
           "en": "Part 4 · Consult",
-          "ar": "الجزء 4 · الاستشارة"
+          "ar": "الجزء 4 · الاستشارة",
+          "de": "Kapitel 4 · Beratung",
+          "ru": "Глава 4 · Консультация"
         },
         "baslik": {
           "tr": "Hangi oda için yazalım?",
           "en": "Which room shall we write about?",
-          "ar": "عن أيّ غرفة نكتب؟"
+          "ar": "عن أيّ غرفة نكتب؟",
+          "de": "Über welchen Raum sollen wir schreiben?",
+          "ru": "О какой комнате напишем?"
         },
         "metin": {
           "tr": "Oda sekmesini seçin; o oda için ilk görüşmede neye baktığımızı görün. Danışma ücretsiz ilk görüşmeyle başlar (kurgusal). Süreler tahminidir; ölçü ve keşiften sonra yazılı takvim verilir.",
           "en": "Pick a room tab to see what we look at in the first meeting. Consults start with a free first meeting (fictional). Durations are estimates; a written schedule follows the measuring visit.",
-          "ar": "اختر تبويب الغرفة لترى ما ننظر إليه في اللقاء الأول. تبدأ الاستشارة بلقاء أول مجاني (افتراضي). المدد تقديرية؛ ويُقدَّم جدول مكتوب بعد زيارة القياس."
+          "ar": "اختر تبويب الغرفة لترى ما ننظر إليه في اللقاء الأول. تبدأ الاستشارة بلقاء أول مجاني (افتراضي). المدد تقديرية؛ ويُقدَّم جدول مكتوب بعد زيارة القياس.",
+          "de": "Wählen Sie den Raumreiter; sehen Sie, worauf wir bei diesem Raum im ersten Gespräch achten. Die Beratung beginnt mit einem kostenlosen Erstgespräch (fiktiv). Die Zeiten sind geschätzt; nach Aufmaß und Besichtigung erhalten Sie einen schriftlichen Zeitplan.",
+          "ru": "Выберите вкладку комнаты; узнайте, на что мы обращаем внимание в этой комнате на первой встрече. Консультация начинается с бесплатной первой встречи (вымышленно). Сроки ориентировочные; после замеров и осмотра вы получите письменный график."
         },
         "btn1Text": {
           "tr": "Danışma iste",
           "en": "Ask for a consult",
-          "ar": "اطلب استشارة"
+          "ar": "اطلب استشارة",
+          "de": "Beratung anfragen",
+          "ru": "Запросить консультацию"
         },
         "btn1Url": "iletisim",
         "btn2Text": {
           "tr": "Hizmetler",
           "en": "Services",
-          "ar": "الخدمات"
+          "ar": "الخدمات",
+          "de": "Leistungen",
+          "ru": "Услуги"
         },
         "btn2Url": "hizmetler",
         "img": "",
@@ -2049,34 +2501,46 @@
         "not": {
           "tr": "Ürün satışı yapılmaz; mobilya ve tekstil önerileri bağımsız tedarikçilerdendir (kurgusal).",
           "en": "We do not sell products; furniture and textile suggestions come from independent suppliers (fictional).",
-          "ar": "لا نبيع منتجات؛ اقتراحات الأثاث والمنسوجات من موردين مستقلين (افتراضي)."
+          "ar": "لا نبيع منتجات؛ اقتراحات الأثاث والمنسوجات من موردين مستقلين (افتراضي).",
+          "de": "Kein Produktverkauf; Möbel- und Textilvorschläge stammen von unabhängigen Lieferanten (fiktiv).",
+          "ru": "Продажа товаров не осуществляется; рекомендации по мебели и текстилю предоставлены независимыми поставщиками (вымышленные)."
         },
         "number": "902160386161",
         "numberText": "+90 216 038 61 61",
         "waLabel": {
           "tr": "WhatsApp ile yaz",
           "en": "Write on WhatsApp",
-          "ar": "اكتب عبر واتساب"
+          "ar": "اكتب عبر واتساب",
+          "de": "Per WhatsApp schreiben",
+          "ru": "Написать в WhatsApp"
         },
         "waTitle": {
           "tr": "WhatsApp",
           "en": "WhatsApp",
-          "ar": "واتساب"
+          "ar": "واتساب",
+          "de": "WhatsApp",
+          "ru": "WhatsApp"
         },
         "waMessage": {
           "tr": "Merhaba Pervaz, bir oda için danışmak istiyorum.",
           "en": "Hello Pervaz, I would like a consult for a room.",
-          "ar": "مرحبًا برفاز، أودّ استشارة بخصوص غرفة."
+          "ar": "مرحبًا برفاز، أودّ استشارة بخصوص غرفة.",
+          "de": "Hallo Pervaz, ich möchte mich über ein Zimmer beraten lassen.",
+          "ru": "Здравствуйте, Перваз, я хотел бы проконсультироваться по поводу комнаты."
         },
         "hours": {
           "tr": "Sal–Cmt 10:00 – 19:00 · randevuyla",
           "en": "Tue–Sat 10:00 – 19:00 · by appointment",
-          "ar": "الثلاثاء–السبت 10:00 – 19:00 · بموعد مسبق"
+          "ar": "الثلاثاء–السبت 10:00 – 19:00 · بموعد مسبق",
+          "de": "Di–Sa 10:00 – 19:00 · nach Vereinbarung",
+          "ru": "Вт–Сб 10:00 – 19:00 · по записи"
         },
         "hoursLabel": {
           "tr": "Stüdyo saatleri",
           "en": "Studio hours",
-          "ar": "ساعات الاستوديو"
+          "ar": "ساعات الاستوديو",
+          "de": "Studiozeiten",
+          "ru": "Часы работы студии"
         },
         "bg": "var(--mx-site-bg, #ffffff)",
         "yaziRenk": "var(--mx-site-text, #111318)",
@@ -2094,17 +2558,23 @@
         "title": {
           "tr": "Hangi oda için yazalım?",
           "en": "Which room shall we write about?",
-          "ar": "عن أيّ غرفة نكتب؟"
+          "ar": "عن أيّ غرفة نكتب؟",
+          "de": "Über welchen Raum sollen wir schreiben?",
+          "ru": "О какой комнате напишем?"
         },
         "btn1Label": {
           "tr": "Danışma iste",
           "en": "Ask for a consult",
-          "ar": "اطلب استشارة"
+          "ar": "اطلب استشارة",
+          "de": "Beratung anfragen",
+          "ru": "Запросить консультацию"
         },
         "btn2Label": {
           "tr": "Arşiv",
           "en": "Archive",
-          "ar": "الأرشيف"
+          "ar": "الأرشيف",
+          "de": "Archiv",
+          "ru": "Архив"
         },
         "description": ""
       },
@@ -2114,12 +2584,16 @@
           "baslik": {
             "tr": "Salon",
             "en": "Living room",
-            "ar": "الصالة"
+            "ar": "الصالة",
+            "de": "Salon",
+            "ru": "Салон"
           },
           "aciklama": {
             "tr": "Oturma düzeni, halı ölçüsü, akşam ışığı",
             "en": "Seating layout, rug size, evening light",
-            "ar": "ترتيب الجلوس ومقاس السجادة وضوء المساء"
+            "ar": "ترتيب الجلوس ومقاس السجادة وضوء المساء",
+            "de": "Sitzanordnung, Teppichgröße, Abendlicht",
+            "ru": "Расстановка сидений, размер ковра, вечерний свет"
           }
         },
         {
@@ -2127,12 +2601,16 @@
           "baslik": {
             "tr": "Yatak odası",
             "en": "Bedroom",
-            "ar": "غرفة النوم"
+            "ar": "غرفة النوم",
+            "de": "Schlafzimmer",
+            "ru": "Спальня"
           },
           "aciklama": {
             "tr": "Perde katmanı, dolap içi, başucu ışığı",
             "en": "Curtain layers, wardrobe interior, bedside light",
-            "ar": "طبقات الستائر وداخل الخزانة وضوء السرير"
+            "ar": "طبقات الستائر وداخل الخزانة وضوء السرير",
+            "de": "Vorhangschichten, Schrankinnenraum, Nachttischlicht",
+            "ru": "Слои штор, внутренность шкафа, ночник"
           }
         },
         {
@@ -2140,12 +2618,16 @@
           "baslik": {
             "tr": "Çalışma köşesi",
             "en": "Work corner",
-            "ar": "ركن العمل"
+            "ar": "ركن العمل",
+            "de": "Arbeitsecke",
+            "ru": "Рабочий уголок"
           },
           "aciklama": {
             "tr": "Pencereye göre masa, raf ve kablo düzeni",
             "en": "Desk by the window, shelves and cable order",
-            "ar": "مكتب بجانب النافذة ورفوف وترتيب الكابلات"
+            "ar": "مكتب بجانب النافذة ورفوف وترتيب الكابلات",
+            "de": "Tisch, Regal und Kabelführung passend zum Fenster",
+            "ru": "Стол, полка и прокладка кабелей с учётом окна"
           }
         },
         {
@@ -2153,12 +2635,16 @@
           "baslik": {
             "tr": "Antre",
             "en": "Entrance",
-            "ar": "المدخل"
+            "ar": "المدخل",
+            "de": "Eingangsbereich",
+            "ru": "Прихожая"
           },
           "aciklama": {
             "tr": "Ayakkabılık, ayna ve ilk izlenim",
             "en": "Shoe storage, mirror and first impression",
-            "ar": "خزانة الأحذية والمرآة والانطباع الأول"
+            "ar": "خزانة الأحذية والمرآة والانطباع الأول",
+            "de": "Schuhschrank, Spiegel und der erste Eindruck",
+            "ru": "Обувница, зеркало и первое впечатление"
           }
         }
       ],
@@ -2203,25 +2689,33 @@
         "hakkinda": {
           "tr": "Kadıköy’de önce yazan, sonra döşeyen kurgusal dekorasyon stüdyosu ve ev dergisi. İçerik kurgusaldır; görseller temsilîdir.",
           "en": "A fictional decoration studio and home magazine in Kadikoy that writes first and furnishes second. Content is fictional; images are representative.",
-          "ar": "استوديو ديكور ومجلة منزلية افتراضيان في قاضي كوي يكتبان أولًا ثم يؤثّثان. المحتوى افتراضي والصور تمثيلية."
+          "ar": "استوديو ديكور ومجلة منزلية افتراضيان في قاضي كوي يكتبان أولًا ثم يؤثّثان. المحتوى افتراضي والصور تمثيلية.",
+          "de": "Ein fiktives Einrichtungsstudio und Wohnmagazin in Kadıköy, das erst schreibt und dann einrichtet. Der Inhalt ist fiktiv; die Bilder sind symbolisch.",
+          "ru": "Вымышленная дизайн-студия интерьера и журнал о доме в Кадыкёе: сначала пишем, потом обставляем. Содержание вымышленное; изображения символические."
         },
         "tel": "+90 216 038 61 61",
         "eposta": "yazi@pervazev.example",
         "adres": {
           "tr": "Moda Caddesi, Ferit Tek Sokak No: 9, Kadıköy, İstanbul (kurgusal adres)",
           "en": "9 Ferit Tek Street, Moda, Kadikoy, Istanbul (fictional address)",
-          "ar": "شارع فريد تك رقم 9، مودا، قاضي كوي، إسطنبول (عنوان افتراضي)"
+          "ar": "شارع فريد تك رقم 9، مودا، قاضي كوي، إسطنبول (عنوان افتراضي)",
+          "de": "Moda Caddesi, Ferit Tek Sokak No: 9, Kadıköy, İstanbul (fiktive Adresse)",
+          "ru": "Moda Caddesi, Ferit Tek Sokak No: 9, Кадыкёй, Стамбул (вымышленный адрес)"
         },
         "cta_ad": {
           "tr": "Danışma iste",
           "en": "Ask for a consult",
-          "ar": "اطلب استشارة"
+          "ar": "اطلب استشارة",
+          "de": "Beratung anfragen",
+          "ru": "Запросить консультацию"
         },
         "cta_url": "iletisim",
         "rightsText": {
           "tr": "Tüm hakları saklıdır · Görseller temsilîdir.",
           "en": "All rights reserved · Images are representative.",
-          "ar": "جميع الحقوق محفوظة · الصور تمثيلية."
+          "ar": "جميع الحقوق محفوظة · الصور تمثيلية.",
+          "de": "Alle Rechte vorbehalten · Die Bilder sind symbolisch.",
+          "ru": "Все права защищены · Изображения иллюстративные."
         },
         "bg": "var(--mx-site-surface, #f6f7f9)",
         "text": "var(--mx-site-text, #111318)",
@@ -2243,12 +2737,16 @@
         "about": {
           "tr": "Pervaz demo temadır; içerik kurgusaldır, görseller temsilîdir.",
           "en": "Pervaz is a demo theme; content is fictional and images are representative.",
-          "ar": "برفاز قالب تجريبي؛ المحتوى افتراضي والصور تمثيلية."
+          "ar": "برفاز قالب تجريبي؛ المحتوى افتراضي والصور تمثيلية.",
+          "de": "Pervaz ist ein Demothema; Inhalte sind fiktiv, Bilder sind repräsentativ.",
+          "ru": "Pervaz — демо-тема; контент вымышленный, изображения иллюстративные."
         },
         "address": {
           "tr": "Moda Caddesi, Ferit Tek Sokak No: 9, Kadıköy, İstanbul (kurgusal adres)",
           "en": "9 Ferit Tek Street, Moda, Kadikoy, Istanbul (fictional address)",
-          "ar": "شارع فريد تك رقم 9، مودا، قاضي كوي، إسطنبول (عنوان افتراضي)"
+          "ar": "شارع فريد تك رقم 9، مودا، قاضي كوي، إسطنبول (عنوان افتراضي)",
+          "de": "Moda Caddesi, Ferit Tek Sokak No: 9, Kadıköy, İstanbul (fiktive Adresse)",
+          "ru": "Moda Caddesi, Ferit Tek Sokak No: 9, Кадыкёй, Стамбул (вымышленный адрес)"
         },
         "phone": "+90 216 038 61 61",
         "email": "yazi@pervazev.example",
@@ -2258,7 +2756,9 @@
             "name": {
               "tr": "KVKK",
               "en": "Privacy (KVKK)",
-              "ar": "حماية البيانات"
+              "ar": "حماية البيانات",
+              "de": "Datenschutz (KVKK)",
+              "ru": "Закон о защите данных (KVKK)"
             },
             "href": "kisiselveriler"
           },
@@ -2266,7 +2766,9 @@
             "name": {
               "tr": "Gizlilik",
               "en": "Privacy policy",
-              "ar": "سياسة الخصوصية"
+              "ar": "سياسة الخصوصية",
+              "de": "Datenschutz",
+              "ru": "Конфиденциальность"
             },
             "href": "gizlilikpolitikasi"
           },
@@ -2274,7 +2776,9 @@
             "name": {
               "tr": "Yasal uyarı",
               "en": "Legal notice",
-              "ar": "إشعار قانوني"
+              "ar": "إشعار قانوني",
+              "de": "Rechtlicher Hinweis",
+              "ru": "Правовое уведомление"
             },
             "href": "yasaluyari"
           }
@@ -2284,14 +2788,18 @@
         "nlKvkk": {
           "tr": "E-postanız yalnızca duyuru göndermek için kullanılır; dilediğiniz an listeden çıkabilirsiniz.",
           "en": "Your e-mail is used only to send announcements; you can leave the list at any time.",
-          "ar": "يُستخدم بريدك الإلكتروني لإرسال الإعلانات فقط، ويمكنك إلغاء الاشتراك في أي وقت."
+          "ar": "يُستخدم بريدك الإلكتروني لإرسال الإعلانات فقط، ويمكنك إلغاء الاشتراك في أي وقت.",
+          "de": "Ihre E-Mail-Adresse wird nur für den Versand von Ankündigungen verwendet; Sie können sich jederzeit abmelden.",
+          "ru": "Ваш e-mail используется только для рассылки объявлений; вы можете отписаться в любой момент."
         },
         "services": [
           {
             "name": {
               "tr": "Arşiv",
               "en": "Archive",
-              "ar": "الأرشيف"
+              "ar": "الأرشيف",
+              "de": "Archiv",
+              "ru": "Архив"
             },
             "href": "referanslar"
           },
@@ -2299,7 +2807,9 @@
             "name": {
               "tr": "Hizmetler",
               "en": "Services",
-              "ar": "الخدمات"
+              "ar": "الخدمات",
+              "de": "Leistungen",
+              "ru": "Услуги"
             },
             "href": "hizmetler"
           },
@@ -2307,7 +2817,9 @@
             "name": {
               "tr": "Danışma iste",
               "en": "Ask for a consult",
-              "ar": "اطلب استشارة"
+              "ar": "اطلب استشارة",
+              "de": "Beratung anfragen",
+              "ru": "Запросить консультацию"
             },
             "href": "iletisim"
           }
@@ -2317,7 +2829,9 @@
             "days": {
               "tr": "Salı – Cumartesi",
               "en": "Tuesday – Saturday",
-              "ar": "الثلاثاء – السبت"
+              "ar": "الثلاثاء – السبت",
+              "de": "Dienstag – Samstag",
+              "ru": "Вторник – Суббота"
             },
             "time": "10:00 – 19:00"
           },
@@ -2325,24 +2839,32 @@
             "days": {
               "tr": "Pazar – Pazartesi",
               "en": "Sunday – Monday",
-              "ar": "الأحد – الاثنين"
+              "ar": "الأحد – الاثنين",
+              "de": "Sonntag – Montag",
+              "ru": "Воскресенье – Понедельник"
             },
             "time": {
               "tr": "Kapalı",
               "en": "Closed",
-              "ar": "مغلق"
+              "ar": "مغلق",
+              "de": "Geschlossen",
+              "ru": "Закрыто"
             }
           }
         ],
         "title_services": {
           "tr": "Hızlı bağlantılar",
           "en": "Quick links",
-          "ar": "روابط سريعة"
+          "ar": "روابط سريعة",
+          "de": "Schnellzugriff",
+          "ru": "Быстрые ссылки"
         },
         "title_hours": {
           "tr": "Stüdyo saatleri",
           "en": "Studio hours",
-          "ar": "ساعات الاستوديو"
+          "ar": "ساعات الاستوديو",
+          "de": "Studiozeiten",
+          "ru": "Часы работы студии"
         }
       },
       "data": [],
@@ -2391,22 +2913,30 @@
         "ust": {
           "tr": "Dekorasyon stüdyosu ve ev dergisi · Sayı 07 · Kış 2026",
           "en": "Decoration studio and home journal · Issue 07 · Winter 2026",
-          "ar": "استوديو ديكور ومجلة منزلية · العدد 07 · شتاء 2026"
+          "ar": "استوديو ديكور ومجلة منزلية · العدد 07 · شتاء 2026",
+          "de": "Dekostudio und Wohnmagazin · Ausgabe 07 · Winter 2026",
+          "ru": "Студия декора и журнал о доме · Выпуск 07 · Зима 2026"
         },
         "baslik": {
           "tr": "Bu sayıda: sessiz odalar",
           "en": "In this issue: quiet rooms",
-          "ar": "في هذا العدد: غرف هادئة"
+          "ar": "في هذا العدد: غرف هادئة",
+          "de": "In dieser Ausgabe: stille Zimmer",
+          "ru": "В этом выпуске: тихие номера"
         },
         "metin": {
           "tr": "Kadıköy’de bir dekorasyon stüdyosunun dergisi. Sayfaları okla ya da kaydırarak çevirin; her yayın bir odanın hikâyesi. İçerik kurgusaldır; görseller temsilîdir.",
           "en": "The magazine of a decoration studio in Kadikoy. Turn the pages with the arrows or by swiping; each spread tells one room’s story. Content is fictional; images are representative.",
-          "ar": "مجلة استوديو ديكور في قاضي كوي. اقلب الصفحات بالأسهم أو بالسحب؛ كل صفحتين تحكيان قصة غرفة. المحتوى افتراضي والصور تمثيلية."
+          "ar": "مجلة استوديو ديكور في قاضي كوي. اقلب الصفحات بالأسهم أو بالسحب؛ كل صفحتين تحكيان قصة غرفة. المحتوى افتراضي والصور تمثيلية.",
+          "de": "Das Magazin eines Einrichtungsstudios in Kadıköy. Blättern Sie mit Pfeilen oder durch Wischen; jede Ausgabe ist die Geschichte eines Raums. Der Inhalt ist fiktiv; die Bilder sind symbolisch.",
+          "ru": "Журнал студии декора в Кадыкёе. Листайте стрелками или смахиванием; каждый выпуск — история одной комнаты. Содержимое вымышленное; изображения условные."
         },
         "tumu": {
           "tr": "Tümü",
           "en": "All",
-          "ar": "الكل"
+          "ar": "الكل",
+          "de": "Alle",
+          "ru": "Все"
         },
         "bg": "var(--mx-site-surface, #f6f7f9)",
         "text": "var(--mx-site-text, #111318)",
@@ -2426,7 +2956,9 @@
             "name": {
               "tr": "Oturma",
               "en": "Living",
-              "ar": "الجلوس"
+              "ar": "الجلوس",
+              "de": "Sitzen",
+              "ru": "Сидение"
             }
           },
           {
@@ -2434,7 +2966,9 @@
             "name": {
               "tr": "Uyku",
               "en": "Sleep",
-              "ar": "النوم"
+              "ar": "النوم",
+              "de": "Schlaf",
+              "ru": "Сон"
             }
           },
           {
@@ -2442,7 +2976,9 @@
             "name": {
               "tr": "Ayrıntı",
               "en": "Details",
-              "ar": "التفاصيل"
+              "ar": "التفاصيل",
+              "de": "Details",
+              "ru": "Подробности"
             }
           }
         ]
@@ -2456,17 +2992,23 @@
           "baslik": {
             "tr": "Keten ve ceviz",
             "en": "Linen and walnut",
-            "ar": "كتان وجوز"
+            "ar": "كتان وجوز",
+            "de": "Leinen und Walnuss",
+            "ru": "Лён и грецкий орех"
           },
           "alt": {
             "tr": "Keten kanepe ve ceviz sehpalı salon",
             "en": "A living room with a linen sofa and a walnut table",
-            "ar": "صالة بأريكة كتانية وطاولة من الجوز"
+            "ar": "صالة بأريكة كتانية وطاولة من الجوز",
+            "de": "Wohnzimmer mit Leinencouch und Walnuss-Tisch",
+            "ru": "Гостиная с льняным диваном и столом из ореха"
           },
           "metin": {
             "tr": "Kanepe yerinde kaldı, yalnız sehpa ve halı değişti.",
             "en": "The sofa stayed; only the table and rug changed.",
-            "ar": "بقيت الأريكة مكانها، وتغيّرت الطاولة والسجادة فقط."
+            "ar": "بقيت الأريكة مكانها، وتغيّرت الطاولة والسجادة فقط.",
+            "de": "Das Sofa blieb an seinem Platz, nur Couchtisch und Teppich wurden getauscht.",
+            "ru": "Диван остался на месте, поменялись только столик и ковёр."
           }
         },
         {
@@ -2477,17 +3019,23 @@
           "baslik": {
             "tr": "Bahçeye bakan salon",
             "en": "A living room facing the garden",
-            "ar": "صالة تطلّ على الحديقة"
+            "ar": "صالة تطلّ على الحديقة",
+            "de": "Saal mit Blick in den Garten",
+            "ru": "Зал с видом на сад"
           },
           "alt": {
             "tr": "Bahçeye açılan geniş pencereli salon",
             "en": "A living room with wide windows onto a garden",
-            "ar": "صالة بنوافذ واسعة تطلّ على حديقة"
+            "ar": "صالة بنوافذ واسعة تطلّ على حديقة",
+            "de": "Wohnzimmer mit großen Fenstern zum Garten",
+            "ru": "Гостиная с большими окнами, выходящими в сад"
           },
           "metin": {
             "tr": "Perdeyi kaldırdık; ışık katmanı pencereden başlıyor.",
             "en": "We took the curtains down; the light layer starts at the window.",
-            "ar": "أزلنا الستائر؛ طبقة الضوء تبدأ من النافذة."
+            "ar": "أزلنا الستائر؛ طبقة الضوء تبدأ من النافذة.",
+            "de": "Wir haben den Vorhang abgenommen; die Lichtschicht beginnt am Fenster.",
+            "ru": "Мы сняли штору; слой света начинается у окна."
           }
         },
         {
@@ -2498,17 +3046,23 @@
           "baslik": {
             "tr": "Balkona açılan oda",
             "en": "A room opening onto the balcony",
-            "ar": "غرفة تنفتح على الشرفة"
+            "ar": "غرفة تنفتح على الشرفة",
+            "de": "Zimmer mit Balkon",
+            "ru": "Комната с выходом на балкон"
           },
           "alt": {
             "tr": "Zeytin ağaçlarına açılan balkonlu yatak odası",
             "en": "A bedroom with a balcony opening onto olive trees",
-            "ar": "غرفة نوم بشرفة تطلّ على أشجار الزيتون"
+            "ar": "غرفة نوم بشرفة تطلّ على أشجار الزيتون",
+            "de": "Schlafzimmer mit Balkon, der auf Olivenbäume blickt",
+            "ru": "Спальня с балконом, открывающимся на оливковые деревья"
           },
           "metin": {
             "tr": "Hasır sandalye ve yeşil perde; yaz evi için sade bir düzen.",
             "en": "A wicker chair and green curtains; a simple order for a summer house.",
-            "ar": "كرسي من الخيزران وستائر خضراء؛ ترتيب بسيط لبيت صيفي."
+            "ar": "كرسي من الخيزران وستائر خضراء؛ ترتيب بسيط لبيت صيفي.",
+            "de": "Rattanstuhl und grüner Vorhang; eine schlichte Einrichtung für das Sommerhaus.",
+            "ru": "Плетёный стул и зелёная штора; простое оформление для летнего дома."
           }
         },
         {
@@ -2519,17 +3073,23 @@
           "baslik": {
             "tr": "Keten nevresim",
             "en": "Linen bedding",
-            "ar": "مفارش كتان"
+            "ar": "مفارش كتان",
+            "de": "Leinenbettwäsche",
+            "ru": "Льняное постельное бельё"
           },
           "alt": {
             "tr": "Keten nevresimli dağınık yatak",
             "en": "An unmade bed with linen bedding",
-            "ar": "سرير غير مرتّب بمفارش كتان"
+            "ar": "سرير غير مرتّب بمفارش كتان",
+            "de": "Ungemachtes Bett mit Leinenbettwäsche",
+            "ru": "Неубранная кровать с льняным постельным бельём"
           },
           "metin": {
             "tr": "Yıkandıkça yumuşayan kumaş; bakım kartı yatağın yanında.",
             "en": "Fabric that softens with every wash; the care card sits by the bed.",
-            "ar": "قماش يزداد نعومة مع كل غسلة؛ وبطاقة العناية بجانب السرير."
+            "ar": "قماش يزداد نعومة مع كل غسلة؛ وبطاقة العناية بجانب السرير.",
+            "de": "Ein Stoff, der mit jeder Wäsche weicher wird; die Pflegekarte liegt neben dem Bett.",
+            "ru": "Ткань, которая с каждой стиркой становится мягче; карточка по уходу лежит у кровати."
           }
         },
         {
@@ -2540,17 +3100,23 @@
           "baslik": {
             "tr": "Raf düzeni",
             "en": "Shelf order",
-            "ar": "ترتيب الرف"
+            "ar": "ترتيب الرف",
+            "de": "Regalordnung",
+            "ru": "Расстановка на полках"
           },
           "alt": {
             "tr": "Seramik vazolar, mum ve hasır sepet",
             "en": "Ceramic vases, a candle and a woven basket",
-            "ar": "مزهريات خزفية وشمعة وسلة منسوجة"
+            "ar": "مزهريات خزفية وشمعة وسلة منسوجة",
+            "de": "Keramikvasen, eine Kerze und ein geflochtener Korb",
+            "ru": "Керамические вазы, свеча и плетеная корзина"
           },
           "metin": {
             "tr": "Üç yükseklik, bir doku, bir boşluk.",
             "en": "Three heights, one texture, one gap.",
-            "ar": "ثلاثة ارتفاعات وملمس واحد وفراغ واحد."
+            "ar": "ثلاثة ارتفاعات وملمس واحد وفراغ واحد.",
+            "de": "Drei Höhen, eine Textur, ein Freiraum.",
+            "ru": "Три высоты, одна фактура, одно свободное место."
           }
         },
         {
@@ -2561,17 +3127,23 @@
           "baslik": {
             "tr": "Tek vazo",
             "en": "A single vase",
-            "ar": "مزهرية واحدة"
+            "ar": "مزهرية واحدة",
+            "de": "Einzelne Vase",
+            "ru": "Одна ваза"
           },
           "alt": {
             "tr": "Ahşap masada tek seramik vazo",
             "en": "A single ceramic vase on a wooden table",
-            "ar": "مزهرية خزفية واحدة على طاولة خشبية"
+            "ar": "مزهرية خزفية واحدة على طاولة خشبية",
+            "de": "Eine einzelne Keramikvase auf einem Holztisch",
+            "ru": "Одна керамическая ваза на деревянном столе"
           },
           "metin": {
             "tr": "Masanın üstünde yalnız bir nesne; göz dinlenir.",
             "en": "Only one object on the table; the eye rests.",
-            "ar": "شيء واحد فقط على الطاولة؛ فترتاح العين."
+            "ar": "شيء واحد فقط على الطاولة؛ فترتاح العين.",
+            "de": "Nur ein Gegenstand auf dem Tisch; die Augen ruhen.",
+            "ru": "На столе только один предмет; глаз отдыхает."
           }
         }
       ],
@@ -2619,17 +3191,23 @@
         "ust": {
           "tr": "Takvim",
           "en": "Schedule",
-          "ar": "الجدول"
+          "ar": "الجدول",
+          "de": "Kalender",
+          "ru": "Календарь"
         },
         "baslik": {
           "tr": "Bir oda kaç hafta sürer?",
           "en": "How many weeks does a room take?",
-          "ar": "كم أسبوعًا تستغرق غرفة واحدة؟"
+          "ar": "كم أسبوعًا تستغرق غرفة واحدة؟",
+          "de": "Wie viele Wochen dauert ein Raum?",
+          "ru": "Сколько недель занимает комната?"
         },
         "metin": {
           "tr": "İlk görüşme tarihini seçin; her adımın tahmini bitişi hesaplansın. Süreler tahminidir; ölçü ve keşiften sonra yazılı takvim verilir.",
           "en": "Pick the first meeting date to see each step’s estimated end. Durations are estimates; a written schedule follows the measuring visit.",
-          "ar": "اختر تاريخ اللقاء الأول لتُحسب نهاية كل خطوة التقديرية. المدد تقديرية؛ ويُقدَّم جدول مكتوب بعد زيارة القياس."
+          "ar": "اختر تاريخ اللقاء الأول لتُحسب نهاية كل خطوة التقديرية. المدد تقديرية؛ ويُقدَّم جدول مكتوب بعد زيارة القياس.",
+          "de": "Wählen Sie das Datum des ersten Termins, um die voraussichtliche Fertigstellung jedes Schritts zu sehen. Die Dauer ist eine Schätzung; nach dem Messbesuch erhalten Sie einen schriftlichen Zeitplan.",
+          "ru": "Выберите дату первой встречи, чтобы увидеть предполагаемый срок завершения каждого этапа. Сроки являются ориентировочными; после визита для замера вы получите письменный график."
         },
         "bg": "var(--mx-site-bg, #ffffff)",
         "text": "var(--mx-site-text, #111318)",
@@ -2644,29 +3222,39 @@
         "haftaKalip": {
           "tr": "{n} hafta",
           "en": "{n} wk",
-          "ar": "{n} أسبوع"
+          "ar": "{n} أسبوع",
+          "de": "{n} Woche",
+          "ru": "{n} нед."
         },
         "toplamEtiket": {
           "tr": "Toplam tahmini süre",
           "en": "Total estimated time",
-          "ar": "المدة التقديرية الإجمالية"
+          "ar": "المدة التقديرية الإجمالية",
+          "de": "Geschätzte Gesamtdauer",
+          "ru": "Ориентировочная общая продолжительность"
         },
         "tarihEtiket": {
           "tr": "İlk görüşme",
           "en": "First meeting",
-          "ar": "اللقاء الأول"
+          "ar": "اللقاء الأول",
+          "de": "Erstgespräch",
+          "ru": "Первая встреча"
         },
         "teslimEtiket": {
           "tr": "Tahmini bitiş",
           "en": "Estimated finish",
-          "ar": "الانتهاء التقديري"
+          "ar": "الانتهاء التقديري",
+          "de": "Voraussichtliches Ende",
+          "ru": "Ожидаемое завершение"
         },
         "bgcolor": "var(--mx-site-bg, #ffffff)",
         "color": "var(--mx-site-text, #111318)",
         "cta_ad": {
           "tr": "Danışma iste",
           "en": "Ask for a consult",
-          "ar": "اطلب استشارة"
+          "ar": "اطلب استشارة",
+          "de": "Beratung anfragen",
+          "ru": "Запросить консультацию"
         },
         "cta_url": "iletisim"
       },
@@ -2677,12 +3265,16 @@
           "baslik": {
             "tr": "Oda notu",
             "en": "Room note",
-            "ar": "ملاحظة الغرفة"
+            "ar": "ملاحظة الغرفة",
+            "de": "Zimmernotiz",
+            "ru": "Заметка о номере"
           },
           "metin": {
             "tr": "Dinler, ölçer, eldeki eşyayı sayarız.",
             "en": "We listen, measure and count what you own.",
-            "ar": "نستمع ونقيس ونحصي ما لديك."
+            "ar": "نستمع ونقيس ونحصي ما لديك.",
+            "de": "Wir hören zu, messen und zählen, was Sie besitzen.",
+            "ru": "Мы слушаем, измеряем и подсчитываем ваше имущество."
           }
         },
         {
@@ -2691,12 +3283,16 @@
           "baslik": {
             "tr": "Numune ve öneri",
             "en": "Samples and proposal",
-            "ar": "العيّنات والمقترح"
+            "ar": "العيّنات والمقترح",
+            "de": "Muster und Empfehlung",
+            "ru": "Образец и рекомендация"
           },
           "metin": {
             "tr": "İki seçenekli, iki sayfalık yazılı öneri.",
             "en": "A two-page written proposal with two options.",
-            "ar": "مقترح مكتوب من صفحتين بخيارين."
+            "ar": "مقترح مكتوب من صفحتين بخيارين.",
+            "de": "Zweitägiges schriftliches Angebot mit zwei Optionen.",
+            "ru": "Двухстраничное письменное предложение с двумя вариантами."
           }
         },
         {
@@ -2705,12 +3301,16 @@
           "baslik": {
             "tr": "Tedarik",
             "en": "Sourcing",
-            "ar": "التوريد"
+            "ar": "التوريد",
+            "de": "Beschaffung",
+            "ru": "Снабжение"
           },
           "metin": {
             "tr": "Kumaş, ışık ve mobilya siparişleri; sipariş sizin adınıza.",
             "en": "Fabric, lighting and furniture orders, placed in your name.",
-            "ar": "طلبات الأقمشة والإضاءة والأثاث باسمك."
+            "ar": "طلبات الأقمشة والإضاءة والأثاث باسمك.",
+            "de": "Bestellungen für Stoff, Beleuchtung und Möbel; die Bestellung erfolgt auf Ihren Namen.",
+            "ru": "Заказы на ткань, освещение и мебель; заказ оформляется на ваше имя."
           }
         },
         {
@@ -2719,12 +3319,16 @@
           "baslik": {
             "tr": "Uygulama",
             "en": "Installation",
-            "ar": "التنفيذ"
+            "ar": "التنفيذ",
+            "de": "Montage",
+            "ru": "Монтаж"
           },
           "metin": {
             "tr": "Boya, perde, raf ve montaj.",
             "en": "Paint, curtains, shelves and assembly.",
-            "ar": "الدهان والستائر والرفوف والتركيب."
+            "ar": "الدهان والستائر والرفوف والتركيب.",
+            "de": "Streichen, Vorhänge, Regale und Montage.",
+            "ru": "Покраска, шторы, полки и монтаж."
           }
         },
         {
@@ -2733,12 +3337,16 @@
           "baslik": {
             "tr": "Son dokunuş",
             "en": "Final touch",
-            "ar": "اللمسة الأخيرة"
+            "ar": "اللمسة الأخيرة",
+            "de": "Letzter Feinschliff",
+            "ru": "Финальный штрих"
           },
           "metin": {
             "tr": "Stil, fotoğraf ve bakım kartı.",
             "en": "Styling, photographs and a care card.",
-            "ar": "التنسيق والتصوير وبطاقة العناية."
+            "ar": "التنسيق والتصوير وبطاقة العناية.",
+            "de": "Styling, Foto und Pflegekarte.",
+            "ru": "Стиль, фото и карточка по уходу."
           }
         }
       ],

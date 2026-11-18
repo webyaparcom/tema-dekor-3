@@ -2,7 +2,9 @@
   "name": {
     "tr": "Künye",
     "en": "Masthead",
-    "ar": "بطاقة المجلة"
+    "ar": "بطاقة المجلة",
+    "de": "Redaktion",
+    "ru": "Редакция"
   },
   "status": "play",
   "category": "",
@@ -23,7 +25,9 @@
   "description": {
     "tr": "Fanzinden stüdyoya on beş yıl.",
     "en": "Fifteen years from fanzine to studio.",
-    "ar": "خمسة عشر عامًا من مجلة هواة إلى استوديو."
+    "ar": "خمسة عشر عامًا من مجلة هواة إلى استوديو.",
+    "de": "Fünfzehn Jahre vom Fanzine zum Studio.",
+    "ru": "Пятнадцать лет от фанзина до студии."
   },
   "spot": {
     "tr": "",
@@ -34,12 +38,16 @@
   "title": {
     "tr": "Künye",
     "en": "Masthead",
-    "ar": "بطاقة المجلة"
+    "ar": "بطاقة المجلة",
+    "de": "Redaktion",
+    "ru": "Редакция"
   },
   "keyword": {
     "tr": "hakkımızda",
     "en": "about",
-    "ar": "من نحن"
+    "ar": "من نحن",
+    "de": "Über uns",
+    "ru": "О нас"
   },
   "text": {},
   "update": "2026-11-16T20:41:28.144Z",

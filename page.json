@@ -5,12 +5,16 @@
       "name": {
         "tr": "Hizmetler",
         "en": "Services",
-        "ar": "الخدمات"
+        "ar": "الخدمات",
+        "de": "Leistungen",
+        "ru": "Услуги"
       },
       "description": {
         "tr": "Bir odanın dört katmanı ve haftalık takvim.",
         "en": "The four layers of a room and a weekly schedule.",
-        "ar": "طبقات الغرفة الأربع وجدول أسبوعي."
+        "ar": "طبقات الغرفة الأربع وجدول أسبوعي.",
+        "de": "Die vier Schichten eines Raumes und ein Wochenplan.",
+        "ru": "Четыре слоя комнаты и недельное расписание."
       },
       "path": "hizmetler",
       "icon": "layers",
@@ -31,7 +35,9 @@
       "name": {
         "tr": "Künye",
         "en": "Masthead",
-        "ar": "بطاقة المجلة"
+        "ar": "بطاقة المجلة",
+        "de": "Redaktion",
+        "ru": "Редакция"
       },
       "status": "play",
       "id": "hakkimizda",
@@ -52,7 +58,9 @@
       "description": {
         "tr": "Fanzinden stüdyoya on beş yıl.",
         "en": "Fifteen years from fanzine to studio.",
-        "ar": "خمسة عشر عامًا من مجلة هواة إلى استوديو."
+        "ar": "خمسة عشر عامًا من مجلة هواة إلى استوديو.",
+        "de": "Fünfzehn Jahre vom Fanzine zum Studio.",
+        "ru": "Пятнадцать лет от фанзина до студии."
       }
     },
     {
@@ -60,12 +68,16 @@
       "name": {
         "tr": "Arşiv",
         "en": "Archive",
-        "ar": "الأرشيف"
+        "ar": "الأرشيف",
+        "de": "Archiv",
+        "ru": "Архив"
       },
       "description": {
         "tr": "Dergi arşivi: iki sayfalık oda hikâyeleri; görseller temsilîdir.",
         "en": "Magazine archive: two-page room stories; images are representative.",
-        "ar": "أرشيف المجلة: قصص غرف على صفحتين؛ الصور تمثيلية."
+        "ar": "أرشيف المجلة: قصص غرف على صفحتين؛ الصور تمثيلية.",
+        "de": "Magazinarchiv: zweiseitige Raumgeschichten; die Bilder sind symbolisch.",
+        "ru": "Архив журнала: двухстраничные истории о комнатах; изображения условные."
       },
       "path": "referanslar",
       "icon": "menu_book",
@@ -85,7 +97,9 @@
       "name": {
         "tr": "İletişim",
         "en": "Contact",
-        "ar": "اتصل بنا"
+        "ar": "اتصل بنا",
+        "de": "Kontakt",
+        "ru": "Контакты"
       },
       "status": "play",
       "id": "iletisim",
@@ -106,7 +120,9 @@
       "description": {
         "tr": "Danışma formu, adres ve stüdyo saatleri.",
         "en": "Consult form, address and studio hours.",
-        "ar": "نموذج الاستشارة والعنوان وساعات الاستوديو."
+        "ar": "نموذج الاستشارة والعنوان وساعات الاستوديو.",
+        "de": "Beratungsformular, Adresse und Studiozeiten.",
+        "ru": "Форма консультации, адрес и часы работы студии."
       }
     }
   ],
