@@ -4,12 +4,16 @@
   "description": {
     "tr": "Pervaz Ev Defteri: Kadıköy’de dekorasyon stüdyosu ve ev dergisi — iki sayfalık oda hikâyeleri, odanın katmanları, haftalık takvim ve oda planından danışma. Demo site; içerik kurgusaldır.",
     "en": "Pervaz Home Journal: a decoration studio and home magazine in Kadikoy — two-page room stories, the layers of a room, a weekly schedule and consults by room plan. Demo site; content is fictional.",
-    "ar": "دفتر بيت برفاز: استوديو ديكور ومجلة منزلية في قاضي كوي — قصص غرف على صفحتين وطبقات الغرفة وجدول أسبوعي واستشارة حسب مخطط الغرفة. موقع تجريبي؛ المحتوى افتراضي."
+    "ar": "دفتر بيت برفاز: استوديو ديكور ومجلة منزلية في قاضي كوي — قصص غرف على صفحتين وطبقات الغرفة وجدول أسبوعي واستشارة حسب مخطط الغرفة. موقع تجريبي؛ المحتوى افتراضي.",
+    "de": "Pervaz Ev Defteri: Einrichtungsstudio und Wohnmagazin in Kadıköy — zweiseitige Raumgeschichten, die Schichten eines Raums, Wochenkalender und Beratung anhand des Raumplans. Demo-Website; der Inhalt ist fiktiv.",
+    "ru": "Pervaz Ev Defteri: студия декора и журнал о доме в Кадыкёе — двухстраничные истории о комнатах, слои комнаты, недельный календарь и консультация по плану комнаты. Демонстрационный сайт; содержимое вымышленное."
   },
   "keyword": {
     "tr": "dekorasyon, ev dergisi, iç mekân, oda tasarımı, mobilya seçimi, Kadıköy",
     "en": "decoration, home magazine, interiors, room design, furniture selection, Kadikoy",
-    "ar": "ديكور، مجلة منزلية، تصميم داخلي، تصميم الغرف، اختيار الأثاث، قاضي كوي"
+    "ar": "ديكور، مجلة منزلية، تصميم داخلي، تصميم الغرف، اختيار الأثاث، قاضي كوي",
+    "de": "Dekoration, Wohnmagazin, Innenraum, Raumgestaltung, Möbelauswahl, Kadıköy",
+    "ru": "декор, журнал о доме, интерьер, дизайн комнат, выбор мебели, Кадыкёй"
   },
   "category": "Kurumsal",
   "name": "Pervaz",
@@ -18,15 +22,27 @@
     "tr": true,
     "en": true,
     "ar": true,
-    "de": false,
-    "ru": false,
+    "de": true,
+    "ru": true,
     "es": false,
     "fr": false,
     "it": false,
     "ja": false,
     "zh": false,
     "ko": false,
-    "pt": false
+    "pt": false,
+    "fa": false,
+    "he": false,
+    "ur": false,
+    "nl": false,
+    "pl": false,
+    "uk": false,
+    "az": false,
+    "ka": false,
+    "el": false,
+    "bg": false,
+    "ro": false,
+    "hi": false
   },
   "logo": "logo.png",
   "multi": false,

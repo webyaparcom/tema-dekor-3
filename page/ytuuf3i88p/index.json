@@ -3,17 +3,23 @@
   "name": {
     "tr": "Arşiv",
     "en": "Archive",
-    "ar": "الأرشيف"
+    "ar": "الأرشيف",
+    "de": "Archiv",
+    "ru": "Архив"
   },
   "description": {
     "tr": "Dergi arşivi: iki sayfalık oda hikâyeleri; görseller temsilîdir.",
     "en": "Magazine archive: two-page room stories; images are representative.",
-    "ar": "أرشيف المجلة: قصص غرف على صفحتين؛ الصور تمثيلية."
+    "ar": "أرشيف المجلة: قصص غرف على صفحتين؛ الصور تمثيلية.",
+    "de": "Magazinarchiv: zweiseitige Raumgeschichten; die Bilder sind symbolisch.",
+    "ru": "Архив журнала: двухстраничные истории о комнатах; изображения условные."
   },
   "keyword": {
     "tr": "dergi, oda hikâyesi",
     "en": "magazine, room story",
-    "ar": "مجلة، قصة غرفة"
+    "ar": "مجلة، قصة غرفة",
+    "de": "Zeitschrift, Zimmergeschichte",
+    "ru": "журнал, история комнаты"
   },
   "path": "referanslar",
   "icon": "menu_book",
@@ -33,7 +39,9 @@
   "title": {
     "tr": "Arşiv",
     "en": "Archive",
-    "ar": "الأرشيف"
+    "ar": "الأرشيف",
+    "de": "Archiv",
+    "ru": "Архив"
   },
   "date": "2026-11-16T20:23:27.626Z",
   "update": "2026-11-16T20:41:28.148Z"
