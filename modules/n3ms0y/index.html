@@ -92,22 +92,25 @@
   (() => {
     const P = "modulex-galeri-dergi-sayfa";
     const az = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    /* 3 Ara 2026 (kırık taraması #19): yayın/ok öznitelikleri data-kt* idi — tema-kirik-tara.js de aday düğmeleri data-kt="<n>" ile
+       işaretliyor; [data-kt="1"] ilk eşleşme 2. yayın div'i olunca «ileri» oku yerine yayın tıklanıyor, ok ölü görünüyordu. Modüle
+       özgü data-gds* (galeri-dergi-sayfa) adına taşındı; davranış aynı. */
     const kitap = (s, P) => {
-        const Y = [...s.querySelectorAll("[data-kt]")];
+        const Y = [...s.querySelectorAll("[data-gds]")];
         if (Y.length < 2) return;
         s.classList.add(P + "--kjs");
-        const say = s.querySelector("[data-kt-say]");
-        const G = [...s.querySelectorAll("[data-kt-git]")];
+        const say = s.querySelector("[data-gds-say]");
+        const G = [...s.querySelectorAll("[data-gds-git]")];
         const rtl = () => getComputedStyle(s).direction === "rtl";
         let n = 0;
         const goster = (i, yon) => {
           n = Math.max(0, Math.min(Y.length - 1, i));
           Y.forEach((y, j) => { y.hidden = j !== n; y.classList.remove(P + "--ileri", P + "--geri"); });
           if (yon) { void Y[n].offsetWidth; Y[n].classList.add(P + (yon > 0 ? "--ileri" : "--geri")); }
-          if (say) say.textContent = Y[n].dataset.ktEtiket || "";
-          G.forEach((b) => { b.disabled = Number(b.dataset.ktGit) < 0 ? n === 0 : n === Y.length - 1; });
+          if (say) say.textContent = Y[n].dataset.gdsEtiket || "";
+          G.forEach((b) => { b.disabled = Number(b.dataset.gdsGit) < 0 ? n === 0 : n === Y.length - 1; });
         };
-        G.forEach((b) => b.addEventListener("click", () => { const d = Number(b.dataset.ktGit); if (n + d >= 0 && n + d < Y.length) goster(n + d, d); }));
+        G.forEach((b) => b.addEventListener("click", () => { const d = Number(b.dataset.gdsGit); if (n + d >= 0 && n + d < Y.length) goster(n + d, d); }));
         s.addEventListener("keydown", (e) => {
           if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
           const d = (e.key === "ArrowRight") !== rtl() ? 1 : -1;

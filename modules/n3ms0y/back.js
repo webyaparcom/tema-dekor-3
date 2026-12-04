@@ -99,9 +99,9 @@ const sar = (ic, A) => {
     for (let i = 0; i < L.length; i += 2) C.push(L.slice(i, i + 2));
     const etk = (i) => `${no(i * 2)}${C[i].length > 1 ? `–${no(i * 2 + 1)}` : ""} / ${no(L.length - 1)}`;
     const sayfa = (k, j) => `<article class="${P}-sayfa"><div class="${P}-kap">${gH(k, "g", true)}</div><div class="${P}-yazi">${kH(k)}${bH(k)}${mH(k)}</div><span class="${P}-sno" aria-hidden="true">${no(j)}</span></article>`;
-    const yayin = C.map((c, i) => `<div class="${P}-yayin${c.length < 2 ? ` ${P}-yayin--tek` : ""}" data-kt="${i}" data-kt-etiket="${etk(i)}">${c.map((k, j) => sayfa(k, i * 2 + j)).join("")}</div>`).join("");
-    const ok = (d, y) => `<button type="button" class="${P}-ok" data-kt-git="${d}" aria-label="${d < 0 ? "@previous@" : "@next@"}"><span class="material-symbols-outlined mx-flip" aria-hidden="true">${y}</span></button>`;
-    const arac = C.length > 1 ? `<div class="${P}-arac">${ok(-1, "arrow_back")}<p class="${P}-sayac" aria-live="polite"><bdi dir="ltr" data-kt-say>${etk(0)}</bdi></p>${ok(1, "arrow_forward")}</div>` : "";
+    const yayin = C.map((c, i) => `<div class="${P}-yayin${c.length < 2 ? ` ${P}-yayin--tek` : ""}" data-gds="${i}" data-gds-etiket="${etk(i)}">${c.map((k, j) => sayfa(k, i * 2 + j)).join("")}</div>`).join("");
+    const ok = (d, y) => `<button type="button" class="${P}-ok" data-gds-git="${d}" aria-label="${d < 0 ? "@previous@" : "@next@"}"><span class="material-symbols-outlined mx-flip" aria-hidden="true">${y}</span></button>`;
+    const arac = C.length > 1 ? `<div class="${P}-arac">${ok(-1, "arrow_back")}<p class="${P}-sayac" aria-live="polite"><bdi dir="ltr" data-gds-say>${etk(0)}</bdi></p>${ok(1, "arrow_forward")}</div>` : "";
     return `<div class="${P}-kitap">${yayin}</div>${arac}`;
   };
 const B = { ust: metinAl(des, ["ust","badge","kicker"]), baslik: metinAl(des, ["baslik","title"]), metin: metinAl(des, ["metin","description"]) };
